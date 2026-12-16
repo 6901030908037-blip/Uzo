@@ -2,295 +2,452 @@
 <html lang="th">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="mobile-web-app-capable" content="yes">
-<meta name="theme-color" content="#b91c1c">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23b91c1c'/><path d='M62 24a28 28 0 1 0 14 52 24 24 0 1 1-14-52z' fill='%23fff'/></svg>">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#5c1d24">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%235c1d24'/><path d='M62 24a28 28 0 1 0 14 52 24 24 0 1 1-14-52z' fill='%23f6d5d7'/></svg>">
 <title>หัยฎ์ & มุสลิมะฮ์</title>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Thai:wght@600;700&family=Sarabun:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Noto+Serif+Thai:wght@600;700&family=Sarabun:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f8f8f8;--card:#ffffff;--soft:#fef2f2;--rose:#fee2e2;--rose-b:#fca5a5;--red:#b91c1c;--red-d:#7f1d1d;--ink:#141414;--muted:#525252;--line:#e5e5e5}
+:root{--bg:#fdf6f5;--carp:#f6d5d7;--carp-d:#e5a9ad;--card:#ffffff;--maroon:#682028;--maroon-d:#451218;--ink:#38161a;--muted:#7d5459;--line:#eed4d6}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:"Sarabun",sans-serif;font-size:15.5px;line-height:1.6;padding-bottom:82px;touch-action:manipulation}
-.app-bar{position:sticky;top:0;z-index:20;background:var(--card);border-bottom:1.5px solid var(--line);padding:12px 16px;display:flex;align-items:center;justify-content:space-between;box-shadow:0 2px 8px rgba(0,0,0,.04)}
-.brand{display:flex;align-items:center;gap:10px}
-.app-icon{width:38px;height:38px;border-radius:11px;background:var(--red);color:#fff;display:grid;place-items:center;flex-shrink:0}
-.app-title{font-family:"Noto Serif Thai",serif;font-size:1.12rem;font-weight:700;line-height:1.2;color:var(--ink)}
-.app-title span{color:var(--red)}
-.app-sub{font-size:.76rem;color:var(--muted)}
-.pill{background:var(--soft);color:var(--red);border:1px solid var(--rose-b);padding:3px 10px;border-radius:99px;font-size:.76rem;font-weight:700}
-.wrap{max-width:680px;margin:0 auto;padding:14px}
-.panel{display:none;animation:fade .18s ease}.panel.active{display:block}
-@keyframes fade{from{opacity:.4;transform:translateY(4px)}to{opacity:1;transform:none}}
-.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:14px;box-shadow:0 1px 3px rgba(0,0,0,.03)}
-.card.pink{background:var(--soft);border-color:var(--rose-b)}
-.sec-h{display:flex;align-items:center;gap:8px;font-family:"Noto Serif Thai",serif;font-size:1.12rem;font-weight:700;color:var(--red-d);margin:0 0 12px}
-.sec-h svg{width:20px;height:20px;color:var(--red);flex-shrink:0}
-.btn{font:inherit;font-weight:600;padding:9px 13px;border-radius:10px;border:1.5px solid var(--ink);background:#fff;color:var(--ink);cursor:pointer;font-size:.88rem;display:inline-flex;align-items:center;justify-content:center;gap:6px;transition:transform .1s}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Sarabun",sans-serif;font-size:15px;line-height:1.55;padding-bottom:88px}
+.hero{background:linear-gradient(160deg,var(--maroon-d),var(--maroon));color:#fff;padding:16px 16px 46px;border-radius:0 0 30px 30px;position:relative;overflow:hidden}
+.hero svg.bg-art{position:absolute;inset:0;width:100%;height:100%;opacity:.16;pointer-events:none}
+.top-row{display:flex;justify-content:space-between;align-items:center;position:relative;z-index:2}
+.bismillah{font-family:"Amiri",serif;font-size:1.35rem;text-align:center;color:#fde8e9;letter-spacing:.5px}
+.dua-top{font-size:.82rem;text-align:center;color:#f6d5d7;margin-top:2px}
+.icon-btn{width:38px;height:38px;border-radius:50%;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.12);color:#fff;display:grid;place-items:center;cursor:pointer}
+.icon-btn:active{transform:scale(.93)}
+.wrap{max-width:540px;margin:0 auto;padding:0 14px;position:relative;z-index:3}
+.prof-float{margin-top:-32px;background:var(--card);border:1.5px solid var(--line);border-radius:22px;padding:12px 14px;display:flex;align-items:center;gap:12px;box-shadow:0 6px 18px rgba(92,29,36,.08);cursor:pointer}
+.ava-wrap{position:relative;width:54px;height:54px;flex-shrink:0}
+.ava-img{width:54px;height:54px;border-radius:50%;border:2.5px solid var(--carp-d);overflow:hidden;background:var(--carp)}
+.ava-badge{position:absolute;bottom:-2px;right:-2px;width:20px;height:20px;border-radius:50%;background:var(--maroon);color:#fff;display:grid;place-items:center;font-size:10px;border:2px solid #fff}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:15px;margin-top:12px;box-shadow:0 3px 12px rgba(92,29,36,.04)}
+.card.carp{background:linear-gradient(145deg,#fae4e5,var(--carp));border-color:var(--carp-d)}
+.sec-h{display:flex;align-items:center;justify-content:space-between;font-family:"Noto Serif Thai",serif;font-size:1.05rem;font-weight:700;color:var(--maroon);margin:0 0 10px}
+.btn{font:inherit;font-weight:600;padding:8px 13px;border-radius:12px;border:1.5px solid var(--carp-d);background:#fff;color:var(--ink);cursor:pointer;font-size:.86rem;display:inline-flex;align-items:center;justify-content:center;gap:6px;transition:transform .1s}
 .btn:active{transform:scale(.96)}
-.btn.red{background:var(--red);border-color:var(--red);color:#fff}
-.btn.dark{background:var(--ink);color:#fff}
-.cal-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
-.mode-box{display:grid;grid-template-columns:1fr 1fr;gap:8px;background:var(--soft);padding:6px;border-radius:12px;margin-bottom:12px}
-.mode-btn{border:0;background:transparent;padding:8px;border-radius:8px;font:inherit;font-weight:700;font-size:.86rem;color:var(--muted);cursor:pointer}
-.mode-btn.on{background:var(--ink);color:#fff;box-shadow:0 2px 6px rgba(0,0,0,.15)}
+.btn.pri{background:var(--maroon);border-color:var(--maroon);color:#fff}
+.btn.soft{background:var(--carp);border-color:var(--carp-d);color:var(--maroon-d)}
+.btn.full{width:100%;padding:11px;border-radius:14px}
+.pill-tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;background:var(--carp);padding:5px;border-radius:16px;margin-top:12px}
+.p-tab{border:0;background:transparent;padding:7px 4px;border-radius:12px;font:inherit;font-weight:700;font-size:.83rem;color:var(--muted);cursor:pointer}
+.p-tab.on{background:var(--maroon);color:#fff;box-shadow:0 2px 6px rgba(92,29,36,.2)}
 .grid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center}
-.dow{font-weight:700;font-size:.78rem;color:var(--muted);padding:4px 0}
-.day{aspect-ratio:1/1;min-height:38px;border:1px solid var(--line);border-radius:10px;background:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer;font-weight:600;font-size:.9rem;position:relative;user-select:none}
-.day:active{transform:scale(.92)}
-.day.empty{border:0;background:transparent;pointer-events:none}
-.day.today{border:2px solid var(--ink)}
-.day.haid{background:var(--red);color:#fff;border-color:var(--red-d)}
-.day.isti{background:var(--rose);color:var(--red-d);border:1.5px dashed var(--red)}
-.day.tuhr{background:#f5f5f5;border:1.5px dashed #737373}
-.day.pred::after{content:"";width:5px;height:5px;border-radius:50%;background:var(--red);position:absolute;bottom:4px}
-.legend{display:flex;flex-wrap:wrap;gap:10px;font-size:.78rem;margin-top:12px;color:var(--muted)}
-.legend span{display:inline-flex;align-items:center;gap:5px}
-.dot{width:12px;height:12px;border-radius:4px;display:inline-block}
-.f-grid{display:grid;grid-template-columns:1fr;gap:10px}
-@media(min-width:560px){.f-grid{grid-template-columns:1fr 1fr}}
-label{display:grid;gap:4px;font-weight:600;font-size:.86rem}
-input{font:inherit;padding:9px 10px;border:1.5px solid #d4d4d4;border-radius:10px;width:100%;background:#fff}
-.res{margin-top:12px;padding:14px;border-radius:12px;border-left:5px solid var(--red);background:var(--soft)}
-.res.dark{border-left-color:var(--ink);background:#f3f3f3}
-.res ul{margin:6px 0 0;padding-left:1.2em;font-size:.9rem}
-.arab{font-size:1.28rem;font-weight:700;text-align:center;background:#fff;border:1.5px solid var(--rose-b);border-radius:12px;padding:12px;margin:10px 0;color:var(--red-d)}
-.chk{display:flex;align-items:flex-start;gap:10px;padding:9px 0;border-bottom:1px solid var(--line);cursor:pointer;font-weight:400;font-size:.92rem}
-.chk input{width:18px;height:18px;margin-top:2px;accent-color:var(--red);flex-shrink:0}
-table{width:100%;border-collapse:collapse;font-size:.88rem}
-th,td{padding:8px 6px;border-bottom:1px solid var(--line);text-align:left}
-th{background:var(--soft);color:var(--red-d)}
-.colors{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-top:8px}
-.c-box{border:1px solid var(--line);border-radius:8px;padding:6px 4px;text-align:center;font-size:.76rem}
-.swatch{height:20px;border-radius:5px;margin-bottom:4px;border:1px solid #d4d4d4}
-details{border-bottom:1px solid var(--line);padding:10px 0}
-summary{font-weight:700;cursor:pointer;font-size:.94rem}
-details p{margin:6px 0 0;color:var(--muted);font-size:.9rem}
-.hist-item{display:flex;justify-content:space-between;align-items:center;padding:8px 10px;border:1px solid var(--line);border-radius:10px;margin-top:8px;font-size:.85rem}
-.nav-bar{position:fixed;bottom:0;left:0;right:0;z-index:30;background:var(--card);border-top:1.5px solid var(--line);display:grid;grid-template-columns:repeat(3,1fr);padding:6px 8px calc(6px + env(safe-area-inset-bottom));box-shadow:0 -2px 10px rgba(0,0,0,.05)}
-.nav-btn{border:0;background:transparent;color:var(--muted);font:inherit;font-size:.76rem;font-weight:700;display:flex;flex-direction:column;align-items:center;gap:3px;padding:6px 4px;border-radius:12px;cursor:pointer}
-.nav-btn svg{width:22px;height:22px}
-.nav-btn.active{color:var(--red);background:var(--rose)}
+.dow{font-weight:700;font-size:.76rem;color:var(--muted);padding:4px 0}
+.day{aspect-ratio:1/1;min-height:36px;border-radius:50%;border:1px solid transparent;display:flex;align-items:center;justify-content:center;cursor:pointer;font-weight:600;font-size:.88rem;position:relative}
+.day.today{border:1.5px solid var(--maroon);font-weight:700}
+.day.haid{background:var(--maroon);color:#fff}
+.day.isti{background:var(--carp);color:var(--maroon);border:1.5px dashed var(--maroon)}
+.day.tuhr{background:#fff;border:1.5px dashed var(--carp-d)}
+.day.pred::after{content:"★";font-size:8px;color:var(--maroon);position:absolute;bottom:1px}
+.legend{display:flex;flex-wrap:wrap;gap:10px;font-size:.75rem;margin-top:10px;color:var(--muted);justify-content:center}
+.legend span{display:inline-flex;align-items:center;gap:4px}
+.dot{width:10px;height:10px;border-radius:50%;display:inline-block}
+.sum3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center}
+.sum-box{background:#fff;border:1px solid var(--line);border-radius:14px;padding:9px 6px}
+.sum-box small{display:block;font-size:.74rem;color:var(--muted)}
+.sum-box strong{font-size:.88rem;color:var(--maroon)}
+.pepatah-box{position:relative;padding:12px 14px;border-radius:18px;background:linear-gradient(135deg,#fff,var(--carp));border:1px solid var(--carp-d);margin-top:12px}
+.pepatah-q{font-style:italic;font-weight:600;color:var(--maroon-d);font-size:.92rem}
+.arab{font-family:"Amiri",serif;font-size:1.35rem;text-align:center;background:#fff;border:1.5px solid var(--carp-d);border-radius:14px;padding:10px;margin:8px 0;color:var(--maroon)}
+.malay{font-style:italic;text-align:center;background:#fff;border:1.5px solid var(--carp-d);border-radius:14px;padding:10px;margin:8px 0;color:var(--ink);font-size:.9rem}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:10px 0}
+.g4-btn{border:1px solid var(--line);background:#fff;border-radius:14px;padding:10px 4px;text-align:center;font:inherit;font-size:.76rem;font-weight:700;color:var(--ink);cursor:pointer}
+.g4-btn.on{background:var(--maroon);color:#fff;border-color:var(--maroon)}
+.chk{display:flex;gap:8px;padding:7px 0;border-bottom:1px solid var(--line);font-size:.88rem;cursor:pointer}
+.chk input{accent-color:var(--maroon);width:17px;height:17px;flex-shrink:0}
+input,select,textarea{font:inherit;padding:9px 11px;border:1.5px solid var(--carp-d);border-radius:12px;width:100%;background:#fff;color:var(--ink)}
+.row-item{display:flex;justify-content:space-between;align-items:center;padding:11px 12px;background:#fff;border:1px solid var(--line);border-radius:14px;margin-top:8px;cursor:pointer}
+.ava-pick{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:10px 0}
+.ava-opt{border:2px solid var(--line);border-radius:16px;padding:8px;text-align:center;cursor:pointer;background:#fff}
+.ava-opt.on{border-color:var(--maroon);background:var(--carp)}
+.switch{position:relative;width:44px;height:24px;background:#d6b8bb;border-radius:99px;cursor:pointer;transition:.2s}
+.switch.on{background:var(--maroon)}
+.switch::after{content:"";position:absolute;top:3px;left:3px;width:18px;height:18px;border-radius:50%;background:#fff;transition:.2s}
+.switch.on::after{left:23px}
+.nav{position:fixed;bottom:0;left:0;right:0;z-index:30;background:#fff;border-top:1.5px solid var(--line);display:grid;grid-template-columns:1fr 1.15fr 1fr;align-items:center;padding:6px 12px calc(6px + env(safe-area-inset-bottom));box-shadow:0 -4px 16px rgba(92,29,36,.07)}
+.n-btn{border:0;background:transparent;color:var(--muted);font:inherit;font-size:.76rem;font-weight:700;display:flex;flex-direction:column;align-items:center;gap:3px;padding:6px;border-radius:16px;cursor:pointer}
+.n-btn.on{color:var(--maroon)}
+.n-home{background:var(--carp);color:var(--maroon);padding:9px 12px;border-radius:20px;box-shadow:0 3px 10px rgba(92,29,36,.12)}
+.n-home.on{background:var(--maroon);color:#fff}
+.view{display:none}.view.on{display:block;animation:fade .18s}
+@keyframes fade{from{opacity:.4;transform:translateY(4px)}to{opacity:1;transform:none}}
+.modal{position:fixed;inset:0;background:rgba(45,10,15,.55);z-index:50;display:none;align-items:center;justify-content:center;padding:16px}
+.modal.on{display:flex}
+.m-box{background:var(--bg);border:1.5px solid var(--carp-d);border-radius:24px;padding:18px;width:100%;max-width:400px;max-height:88vh;overflow-y:auto}
 </style>
 </head>
 <body>
 
-<header class="app-bar">
-  <div class="brand">
-    <div class="app-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M15 3a9 9 0 1 0 6 15.7A7.5 7.5 0 0 1 15 3z"/></svg></div>
+<header class="hero">
+  <svg class="bg-art" viewBox="0 0 400 160" preserveAspectRatio="none">
+    <circle cx="52" cy="36" r="18" fill="#fff"/><circle cx="60" cy="32" r="15" fill="#451218"/>
+    <circle cx="340" cy="28" r="2" fill="#fff"/><circle cx="315" cy="48" r="1.5" fill="#fff"/><circle cx="95" cy="22" r="1.5" fill="#fff"/>
+    <path d="M0 160V135h35v-15l12-12 12 12v15h25v-22c0-14 24-14 24 0v22h25v-15l12-12 12 12v15h243v25z" fill="#fff"/>
+  </svg>
+  <div class="top-row">
+    <button class="icon-btn" onclick="openView('vProf')" title="โปรไฟล์">☽</button>
     <div>
-      <div class="app-title">หัยฎ์ & <span>มุสลิมะฮ์</span></div>
-      <div class="app-sub">ปฏิทินนับรอบเดือน & คู่มือศาสนบัญญัติ</div>
+      <div class="bismillah">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
+      <div class="dua-top" id="tBless">ขอให้อัลลอฮ์ทรงประทานความสะดวกในทุกเรื่องนะคะ ♡</div>
     </div>
+    <button class="icon-btn" onclick="openView('vSet')" title="ตั้งค่าบัญชี">⚙</button>
   </div>
-  <span class="pill">มัซฮับชาฟีอีย์</span>
 </header>
 
 <main class="wrap">
-<!-- หน้า 1: ปฏิทิน & คำนวณ -->
-<section class="panel active" id="p0">
-  <div class="card">
-    <div class="cal-top">
-      <h2 class="sec-h" style="margin:0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="3"/><path d="M16 2v4M8 2v4M3 10h18"/></svg><span id="mTitle"></span></h2>
-      <div style="display:flex;gap:5px">
-        <button class="btn" style="padding:6px 10px" onclick="moveM(-1)">◀</button>
-        <button class="btn" style="padding:6px 10px" onclick="goNow()">วันนี้</button>
-        <button class="btn" style="padding:6px 10px" onclick="moveM(1)">▶</button>
-      </div>
+  <div class="prof-float" onclick="openView('vProf')">
+    <div class="ava-wrap">
+      <div class="ava-img" id="topAva"></div>
+      <div class="ava-badge">✎</div>
     </div>
-    <div class="mode-box">
-      <button class="mode-btn on" id="mStart" onclick="setMode('start')">● แตะเลือกวันเริ่ม</button>
-      <button class="mode-btn" id="mEnd" onclick="setMode('end')">■ แตะเลือกวันหยุด</button>
+    <div style="flex:1;min-width:0">
+      <div style="font-weight:700;font-size:1rem;color:var(--maroon)" id="topGreet">สวัสดีค่ะ, Fah ♡</div>
+      <div style="font-size:.8rem;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis" id="topBio">ขอให้อัลลอฮ์พอพระทัยในตัวฉันค่ะ ♡</div>
     </div>
-    <div class="grid" id="calGrid"></div>
-    <div class="legend">
-      <span><i class="dot" style="background:var(--red)"></i> หัยฎ์ (≤15 วัน)</span>
-      <span><i class="dot" style="background:var(--rose);border:1px dashed var(--red)"></i> เกิน 15 วัน</span>
-      <span><i class="dot" style="background:#f5f5f5;border:1px dashed #737373"></i> สะอาด 15 วัน</span>
-      <span><i class="dot" style="background:#fff;border:1px solid #ccc;position:relative"><b style="color:var(--red);position:absolute;top:-6px;left:3px">•</b></i> คาดการณ์รอบหน้า</span>
-    </div>
+    <span style="background:var(--carp);color:var(--maroon);font-size:.72rem;font-weight:700;padding:4px 9px;border-radius:99px" id="accBadge">บัญชี</span>
   </div>
 
-  <div class="card">
-    <h2 class="sec-h"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>คำนวณละเอียด (ระบุเวลา)</h2>
-    <div class="f-grid">
-      <label>เวลาที่เลือดเริ่มออก<input type="datetime-local" id="sIn" onchange="calc()"></label>
-      <label>เวลาที่เลือดหยุดสนิท<input type="datetime-local" id="eIn" onchange="calc()"></label>
-      <label>รอบเดือนปกติ (วัน)<input type="number" id="cIn" value="28" min="15" max="60" onchange="calc()"></label>
-      <label>วันหยุดหัยฎ์ครั้งก่อน (ถ้ามี)<input type="datetime-local" id="pIn" onchange="calc()"></label>
-    </div>
-    <div style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap">
-      <button class="btn red" onclick="calc()">คำนวณผล</button>
-      <button class="btn dark" onclick="saveH()">บันทึก</button>
-      <button class="btn" onclick="clrF()">ล้างค่า</button>
-    </div>
-    <div id="resBox"></div>
-  </div>
-
-  <div class="card">
-    <h3 class="sec-h" style="font-size:1rem"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>ประวัติที่บันทึกในเครื่อง</h3>
-    <div id="hList" style="color:var(--muted);font-size:.86rem">ยังไม่มีประวัติการบันทึก</div>
-  </div>
-    <div class="card pink">
-    <h3 class="sec-h" style="font-size:1rem"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>บันทึกถือศีลอดชดใช้ (กอฎออ์รอมฎอน)</h3>
-    <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap">
-      <div>
-        <div style="font-size:.85rem;color:var(--muted)">จำนวนวันที่ต้องชดใช้คงเหลือ</div>
-        <div style="font-size:1.6rem;font-weight:700;color:var(--red)"><span id="qNum">0</span> วัน</div>
+  <!-- VIEW 1: หน้าหลัก / ปฏิทิน (ปุ่มกลาง) -->
+  <section class="view on" id="vHome">
+    <!-- Pepatah ประจำวัน -->
+    <div class="pepatah-box">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:4px">
+        <span style="font-size:.76rem;font-weight:700;color:var(--maroon)">☽ PEPATAH & ข้อคิดประจำวัน</span>
+        <div style="display:flex;gap:5px">
+          <button class="btn" style="padding:2px 8px;font-size:.74rem" onclick="nextPep()">↻ สุ่ม</button>
+          <button class="btn pri" style="padding:2px 8px;font-size:.74rem" onclick="openPepModal()">+ เพิ่ม</button>
+        </div>
       </div>
+      <div class="pepatah-q" id="pepText"></div>
+      <div style="font-size:.8rem;color:var(--muted);margin-top:2px" id="pepSub"></div>
+    </div>
+
+    <!-- ปฏิทิน -->
+    <div class="card">
+      <div class="sec-h">
+        <button class="btn" style="padding:4px 10px" onclick="moveM(-1)">◀</button>
+        <span id="mTitle"></span>
+        <button class="btn" style="padding:4px 10px" onclick="moveM(1)">▶</button>
+      </div>
+      <div class="pill-tabs" style="margin:0 0 10px;grid-template-columns:1fr 1fr">
+        <button class="p-tab on" id="mStart" onclick="setMode('start')">● แตะวันเริ่ม</button>
+        <button class="p-tab" id="mEnd" onclick="setMode('end')">■ แตะวันหยุด</button>
+      </div>
+      <div class="grid" id="calGrid"></div>
+      <div class="legend">
+        <span><i class="dot" style="background:var(--maroon)"></i> ช่วงมีเลือด</span>
+        <span><i class="dot" style="background:var(--carp);border:1px dashed var(--maroon)"></i> เกิน 15 วัน</span>
+        <span><i class="dot" style="background:#fff;border:1px dashed var(--carp-d)"></i> ช่วงสะอาด</span>
+        <span><b style="color:var(--maroon)">★</b> คาดการณ์รอบหน้า</span>
+      </div>
+    </div>
+
+    <!-- สรุปข้อมูลรอบล่าสุด & คำนวณ -->
+    <div class="card carp">
+      <div class="sec-h"><span id="tSum">สรุปข้อมูลรอบล่าสุด</span><button class="btn" style="padding:3px 9px;font-size:.76rem" onclick="saveRec()">💾 บันทึก</button></div>
+      <div class="sum3">
+        <div class="sum-box"><small id="tStartL">เริ่มมีเลือด</small><strong id="sumS">-</strong></div>
+        <div class="sum-box"><small id="tEndL">เลือดหยุด</small><strong id="sumE">-</strong></div>
+        <div class="sum-box"><small id="tNextL">รอบถัดไปประมาณ</small><strong id="sumN">-</strong></div>
+      </div>
+      <div id="calcNote" style="font-size:.84rem;margin-top:9px;color:var(--maroon-d)"></div>
+      <div style="display:flex;gap:6px;margin-top:8px;align-items:center">
+        <span style="font-size:.8rem">รอบปกติ (วัน):</span>
+        <input type="number" id="cIn" value="28" min="15" max="60" style="width:70px;padding:5px 8px" onchange="updCyc()">
+        <button class="btn" style="padding:5px 10px;font-size:.78rem;margin-left:auto" onclick="clrSel()">ล้างที่เลือก</button>
+      </div>
+    </div>
+
+    <!-- ประวัติในบัญชี -->
+    <div class="card">
+      <div class="sec-h"><span id="tHist">ประวัติรอบเดือนในบัญชี</span></div>
+      <div id="hList" style="font-size:.84rem;color:var(--muted)">ยังไม่มีประวัติการบันทึก</div>
+    </div>
+  </section>
+
+  <!-- VIEW 2: วิธีการอาบน้ำฮะดัสใหญ่ (ปุ่มซ้าย) -->
+  <section class="view" id="vGhusl">
+    <div class="card carp" style="text-align:center">
+      <div style="font-size:2.2rem">🚿</div>
+      <div class="sec-h" style="justify-content:center;margin-bottom:4px" id="tGhuslH">วิธีการอาบน้ำฮะดัสใหญ่ (ญาล้อ)</div>
+      <div style="font-size:.84rem;color:var(--muted)">ตามทัศนะมัซฮับชาฟีอีย์</div>
+      <div class="grid4">
+        <button class="g4-btn on" onclick="gTab(0,this)">📖<br>ดุอาอ์</button>
+        <button class="g4-btn" onclick="gTab(1,this)">🚫<br>ข้อห้าม</button>
+        <button class="g4-btn" onclick="gTab(2,this)">⚠️<br>มักโรห์</button>
+        <button class="g4-btn" onclick="gTab(3,this)">⭐<br>วายิบ/สุนนะห์</button>
+      </div>
+    </div>
+
+    <div class="card" id="gBody"></div>
+
+    <div class="card carp" style="text-align:center;font-size:.86rem;font-weight:600;color:var(--maroon)">
+      “และจงทำความสะอาดตัวของเจ้าเถิด” (อัล-มะอิดะฮ์ : 6) ♡
+    </div>
+  </section>
+
+  <!-- VIEW 3: การถือศีลอด & จดชดใช้ (ปุ่มขวา) -->
+  <section class="view" id="vFast">
+    <div class="card carp" style="text-align:center;font-size:.86rem;font-weight:600;color:var(--maroon)">
+      “และพวกเจ้าจงถือศีลอดเถิด เพื่อมุ่งหวังต่ออัลลอฮ์” (อัล-บะเกาะเราะฮ์ : 183)
+    </div>
+
+    <!-- จดวันถือศีลอดชดใช้ -->
+    <div class="card">
+      <div class="sec-h"><span>☽ จดชดถือศีลอด (กอฎออ์)</span><span style="font-size:1.3rem;color:var(--maroon)" id="qNum">0 วัน</span></div>
       <div style="display:flex;gap:6px;flex-wrap:wrap">
-        <button class="btn red" onclick="setQ(1)">+ ขาด 1 วัน</button>
-        <button class="btn dark" onclick="setQ(-1)">✓ ชดแล้ว 1 วัน</button>
+        <button class="btn pri" onclick="setQ(1)">+ ขาด 1 วัน</button>
+        <button class="btn soft" onclick="setQ(-1)">✓ ชดแล้ว 1 วัน</button>
         <button class="btn" onclick="editQ()">แก้ไขเลข</button>
       </div>
+      <div style="font-size:.78rem;color:var(--muted);margin-top:6px">*บันทึกผูกกับบัญชีของคุณโดยอัตโนมัติ</div>
     </div>
-    <div style="font-size:.8rem;color:var(--muted);margin-top:8px">*ต้องถือศีลอดชดใช้ให้ครบก่อนถึงเดือนรอมฎอนปีถัดไป (บันทึกอัตโนมัติในเครื่อง)</div>
-  </div>
-  <script>
-  let qDays=parseInt(localStorage.getItem('qada_days')||'0',10);
-  function showQ(){document.getElementById('qNum').textContent=qDays;localStorage.setItem('qada_days',qDays)}
-  function setQ(n){qDays=Math.max(0,qDays+n);showQ()}
-  function editQ(){const v=prompt('ใส่จำนวนวันที่ต้องถือศีลอดชดใช้ทั้งหมด:',qDays);if(v!==null&&!isNaN(v)&&v.trim()!==''){qDays=Math.max(0,parseInt(v,10));showQ()}}
-  showQ();
-  </script>
 
-</section>
+    <!-- ตั้งเจตนา ภาษาอาหรับ และ ภาษามลายู -->
+    <div class="card">
+      <div class="sec-h"><span>รูปแบบการตั้งเจตนา (เนียตชดใช้)</span></div>
+      <div style="font-size:.8rem;font-weight:700;color:var(--muted)">ภาษาอาหรับ</div>
+      <div class="arab">نَوَيْتُ صَوْمَ غَدٍ عَنْ قَضَاءِ فَرْضِ رَمَضَانَ لِلَّهِ تَعَالَى</div>
+      <div style="display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:var(--muted);margin-bottom:10px">
+        <span>นะวัยตุ เซามะ ฆอดิน อัน กอฎออิล ฟัรฎิ รอมะฎอนะ ลิลลาฮิ ตะอาลา</span>
+        <button class="btn" style="padding:3px 8px;font-size:.75rem" onclick="copyTxt('نَوَيْتُ صَوْمَ غَدٍ عَنْ قَضَاءِ فَرْضِ رَمَضَانَ لِلَّهِ تَعَالَى')">คัดลอก</button>
+      </div>
 
-<!-- หน้า 2: การอาบน้ำฮะดัษ -->
-<section class="panel" id="p1">
-  <div class="card pink">
-    <h2 class="sec-h"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>รุก่น (ข้อบังคับ) อาบน้ำฆุสลฺ</h2>
-    <ol style="margin:0;padding-left:1.3em;font-size:.94rem">
-      <li><strong>การเหนียต:</strong> ตั้งเจตนาในใจพร้อมกับจังหวะแรกที่น้ำสัมผัสส่วนใดส่วนหนึ่งของร่างกาย</li>
-      <li><strong>ให้น้ำทั่วร่างกายและเส้นผม:</strong> น้ำต้องเข้าถึงผิวหนังทุกซอกพับ ใต้เล็บ ใบหู และโคนผมทุกเส้น</li>
-    </ol>
-    <div class="arab">نَوَيْتُ الْغُسْلَ لِرَفْعِ الْحَدَثِ الْأَكْبَرِ لِلَّهِ تَعَالَى</div>
-    <p style="text-align:center;font-size:.88rem;margin:0"><strong>อ่านว่า:</strong> นะวัยตุล ฆุสละ ลิร็อฟอิล หะดะษิล อักบะริ ลิลลาฮิ ตะอาลา<br><em>"ข้าพเจ้าตั้งเจตนาอาบน้ำเพื่อยกฮะดัษใหญ่ เพื่ออัลลอฮ์ตะอาลา"</em></p>
-  </div>
-
-  <div class="card">
-    <h3 class="sec-h"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 9v2m0 4h.01M5 19h14a2 2 0 001.7-3L13.7 4a2 2 0 00-3.4 0L3.3 16A2 2 0 005 19z"/></svg>จุดที่มักพลาด (ทัศนะชาฟีอีย์)</h3>
-    <ul style="margin:0;padding-left:1.2em;font-size:.92rem">
-      <li><strong>สิ่งกีดขวางน้ำ:</strong> ต้องล้างสีทาเล็บ กาวติดเล็บ หรือเครื่องสำอางกันน้ำออกให้หมดก่อนอาบ</li>
-      <li><strong>ผมหนาหรือมัดไว้:</strong> ต้องแกะยางมัดผม/เปียออก แล้วใช้นิ้วสางน้ำให้เปียกทั่วหนังศีรษะ</li>
-      <li><strong>เสียน้ำละหมาดระหว่างอาบ:</strong> หากเผลอใช้ฝ่ามือสัมผัสอวัยวะเพศโดยตรง ถือว่าเสียน้ำละหมาด (ต้องอาบน้ำละหมาดใหม่ก่อนละหมาด แต่การอาบน้ำฆุสลฺยังใช้ได้)</li>
-    </ul>
-  </div>
-
-  <div class="card">
-    <h3 class="sec-h"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg>เช็กลิสต์สุนนะฮ์ 10 ขั้นตอน</h3>
-    <label class="chk"><input type="checkbox"> 1. กล่าว บิสมิลลาฮ์ (بِسْمِ اللَّهِ) ก่อนเริ่ม</label>
-    <label class="chk"><input type="checkbox"> 2. ล้างฝ่ามือทั้งสองข้าง 3 ครั้งก่อนตักน้ำ</label>
-    <label class="chk"><input type="checkbox"> 3. ล้างทำความสะอาดอวัยวะเพศด้วยมือซ้าย</label>
-    <label class="chk"><input type="checkbox"> 4. อาบน้ำละหมาดให้สมบูรณ์เหมือนก่อนละหมาด</label>
-    <label class="chk"><input type="checkbox"> 5. สางผมและรดน้ำลงศีรษะ 3 ครั้ง พร้อมเริ่มเหนียต</label>
-    <label class="chk"><input type="checkbox"> 6. รดน้ำซีกขวาตั้งแต่ไหล่จรดเท้า 3 ครั้ง</label>
-    <label class="chk"><input type="checkbox"> 7. รดน้ำซีกซ้ายตั้งแต่ไหล่จรดเท้า 3 ครั้ง</label>
-    <label class="chk"><input type="checkbox"> 8. ใช้มือถูตามร่างกาย ซอกหู สะดือ และร่องนิ้วเท้า</label>
-    <label class="chk"><input type="checkbox"> 9. หันหน้าไปทางกิบลัตขณะอาบน้ำ (ในที่มิดชิด)</label>
-    <label class="chk"><input type="checkbox"> 10. กล่าวดุอาอ์หลังอาบน้ำละหมาดเมื่อเสร็จสิ้น</label>
-  </div>
-</section>
-
-<!-- หน้า 3: ความรู้ & อิสติฮาเฎาะฮ์ -->
-<section class="panel" id="p2">
-  <div class="card">
-    <h2 class="sec-h"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 016.5 17H20M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z"/></svg>เกณฑ์ระยะเวลา (ชาฟีอีย์)</h2>
-    <table>
-      <tr><th>ประเภท</th><th>สั้นสุด</th><th>ส่วนมาก</th><th>นานสุด</th></tr>
-      <tr><td><strong>หัยฎ์</strong></td><td>24 ชม.</td><td>6–7 วัน</td><td>15 วัน 15 คืน</td></tr>
-      <tr><td><strong>ฏุฮ์รฺ (สะอาด)</strong></td><td>15 วัน</td><td>ตามรอบ</td><td>ไม่จำกัด</td></tr>
-      <tr><td><strong>นิฟาส</strong></td><td>ชั่วขณะ</td><td>40 วัน</td><td>60 วัน</td></tr>
-    </table>
-    <div style="font-weight:700;font-size:.9rem;margin-top:12px">5 สีของเลือดหัยฎ์ (นับเป็นหัยฎ์ทั้งหมดถ้าเข้าเกณฑ์เวลา)</div>
-    <div class="colors">
-      <div class="c-box"><div class="swatch" style="background:#1c1917"></div><strong>ดำ</strong></div>
-      <div class="c-box"><div class="swatch" style="background:#991b1b"></div><strong>แดงเข้ม</strong></div>
-      <div class="c-box"><div class="swatch" style="background:#78350f"></div><strong>น้ำตาล</strong></div>
-      <div class="c-box"><div class="swatch" style="background:#eab308"></div><strong>เหลือง</strong></div>
-      <div class="c-box"><div class="swatch" style="background:#d6d3d1"></div><strong>สีขุ่น</strong></div>
+      <div style="font-size:.8rem;font-weight:700;color:var(--muted)">ภาษามลายู (Bahasa Melayu)</div>
+      <div class="malay">"Sahaja aku berpuasa esok hari kerana menggantikan fardhu Ramadhan kerana Allah Ta'ala"</div>
+      <div style="display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:var(--muted)">
+        <span>ข้าพเจ้าตั้งใจถือศีลอดในวันพรุ่งนี้ เพื่อชดใช้ฟัรฎูรอมฎอน เพื่ออัลลอฮ์ตะอาลา</span>
+        <button class="btn" style="padding:3px 8px;font-size:.75rem" onclick="copyTxt('Sahaja aku berpuasa esok hari kerana menggantikan fardhu Ramadhan kerana Allah Ta\'ala')">คัดลอก</button>
+      </div>
     </div>
-  </div>
+  </section>
 
-  <div class="card pink">
-    <h2 class="sec-h"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>เลือดอิสติฮาเฎาะฮ์ (الاستحاضة)</h2>
-    <p style="margin:0 0 8px;font-size:.92rem">คือเลือดเสียที่ไม่เข้าเกณฑ์หัยฎ์ เช่น ออกรวม <strong>น้อยกว่า 24 ชม.</strong>, ออกต่อเนื่อง <strong>เกิน 15 วัน</strong> หรือออกซ้ำก่อนครบช่วงสะอาด 15 วัน</p>
-    <ol style="margin:0;padding-left:1.3em;font-size:.92rem">
-      <li><strong>ต้องละหมาดและถือศีลอดตามปกติ</strong> (ห้ามละทิ้ง)</li>
-      <li>เมื่อเข้าเวลาละหมาดแต่ละเวลา ให้ล้างทำความสะอาดและซับ/ใส่ผ้าอนามัย</li>
-      <li>อาบน้ำละหมาดใหม่ทุกครั้งหลังเข้าเวลา แล้วรีบละหมาดทันที</li>
-    </ol>
-  </div>
+  <!-- VIEW 4: หน้าโปรไฟล์ & แก้ไขโปรไฟล์ -->
+  <section class="view" id="vProf">
+    <div class="card carp" style="text-align:center">
+      <div class="ava-img" id="profAva" style="width:78px;height:78px;margin:0 auto"></div>
+      <h3 style="margin:8px 0 2px;color:var(--maroon)" id="profName">Fah ♡</h3>
+      <div style="font-size:.8rem;color:var(--muted)" id="profEmail">ยังไม่เข้าสู่ระบบ</div>
+      <div style="background:#fff;border-radius:99px;padding:6px 14px;display:inline-block;font-size:.82rem;margin-top:8px;border:1px solid var(--carp-d)" id="profBioShow"></div>
+    </div>
 
-  <div class="card">
-    <h3 class="sec-h"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8.2 9a4 4 0 017.6 1c0 2-3 3-3 3M12 17h.01"/></svg>คำถามที่พบบ่อย</h3>
-    <details><summary>เลือดหยุดแล้วกลับมาออกอีกภายใน 15 วัน นับยังไง?</summary><p>ถ้ารวมช่วงที่เลือดออกทั้งหมดได้ครบ 24 ชั่วโมง และยังไม่เกินกรอบ 15 วันนับจากวันแรก ถือเป็นหัยฎ์รอบเดียวกัน</p></details>
-    <details><summary>ตกขาวปกติ นับเป็นหัยฎ์ไหม?</summary><p>ตกขาวสีขาวใส/ขุ่นปกติที่ไม่มีเลือดปน ไม่ใช่หัยฎ์ แต่ทำให้เสียน้ำละหมาด ต้องล้างและอาบน้ำละหมาดใหม่ก่อนละหมาด</p></details>
-    <details><summary>ช่วงมีหัยฎ์ ฟังอัลกุรอานหรือซิกิรได้ไหม?</summary><p>ห้ามสัมผัส/แบกมุศหัฟ และห้ามเปล่งเสียงอ่านอัลกุรอานโดยเจตนาอ่านกุรอาน แต่ฟังอัลกุรอาน กล่าวซิกิร และขอดุอาอ์ได้ตามปกติ</p></details>
-  </div>
-</section>
+    <div class="card">
+      <div class="sec-h"><span>แก้ไขโปรไฟล์ & อวตาร</span></div>
+      <label style="font-size:.82rem;font-weight:700">ชื่อเล่น</label>
+      <input type="text" id="inName" maxlength="20" placeholder="เช่น Fah ♡">
+      <label style="font-size:.82rem;font-weight:700;display:block;margin-top:8px">คำคม / ดุอาอ์ประจำตัว</label>
+      <input type="text" id="inBio" maxlength="60" placeholder="ขอให้อัลลอฮ์พอพระทัยในตัวฉันค่ะ ♡">
+      <div style="font-size:.82rem;font-weight:700;margin-top:10px">เลือกรูปแบบการแสดงผล (อวตาร)</div>
+      <div class="ava-pick" id="avaPick"></div>
+      <button class="btn pri full" style="margin-top:8px" onclick="saveProf()">💾 บันทึกการเปลี่ยนแปลง</button>
+    </div>
+
+    <div class="card">
+      <div class="sec-h"><span>ตั้งค่าภาษา / Language</span></div>
+      <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:6px" id="langBtns">
+        <button class="btn" onclick="setLang('th')">ไทย</button>
+        <button class="btn" onclick="setLang('ar')">العربية</button>
+        <button class="btn" onclick="setLang('ms')">Malay</button>
+        <button class="btn" onclick="setLang('en')">English</button>
+      </div>
+    </div>
+
+    <div style="margin-top:12px">
+      <button class="btn pri full" id="authActionBtn" onclick="handleAuthBtn()">ออกจากระบบ</button>
+    </div>
+  </section>
+
+  <!-- VIEW 5: การตั้งค่าบัญชี -->
+  <section class="view" id="vSet">
+    <div class="card">
+      <div class="sec-h"><span>การจัดการบัญชี</span><button class="btn" style="padding:3px 9px;font-size:.76rem" onclick="openView('vHome')">✕ ปิด</button></div>
+      <div class="row-item" onclick="openView('vProf')">
+        <div><strong>👤 ข้อมูลโปรไฟล์</strong><div style="font-size:.78rem;color:var(--muted)">แก้ไขชื่อเล่นและรูปโปรไฟล์</div></div><span>›</span>
+      </div>
+      <div class="row-item" onclick="toggleNoti()">
+        <div><strong>🔔 การตั้งค่าการแจ้งเตือน</strong><div style="font-size:.78rem;color:var(--muted)">แจ้งเตือนวันบันทึกรอบเดือน</div></div>
+        <div class="switch on" id="notiSw"></div>
+      </div>
+      <div class="row-item" onclick="openView('vProf')">
+        <div><strong>🌐 การตั้งค่าภาษา</strong><div style="font-size:.78rem;color:var(--muted)" id="curLangLbl">ไทย</div></div><span>›</span>
+      </div>
+      <div class="row-item" onclick="openBackupModal()">
+        <div><strong>🔒 ข้อมูลและความเป็นส่วนตัว</strong><div style="font-size:.78rem;color:var(--muted)">สำรอง / กู้คืนรหัสบัญชีข้ามเครื่อง</div></div><span>›</span>
+      </div>
+    </div>
+  </section>
 </main>
 
-<nav class="nav-bar">
-  <button class="nav-btn active" onclick="goTab(0,this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="3"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>ปฏิทิน</button>
-  <button class="nav-btn" onclick="goTab(1,this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>อาบน้ำฮะดัษ</button>
-  <button class="nav-btn" onclick="goTab(2,this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 016.5 17H20M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z"/></svg>ความรู้</button>
+<!-- แถบเมนูด้านล่าง: ซ้าย = อาบน้ำฮะดัส | กลาง = หน้าหลัก (ปฏิทิน) | ขวา = ถือศีลอด -->
+<nav class="nav">
+  <button class="n-btn" id="nbGhusl" onclick="openView('vGhusl')">
+    <span style="font-size:1.25rem">💧</span><span id="nlGhusl">อาบน้ำฮะดัส</span>
+  </button>
+  <button class="n-btn n-home on" id="nbHome" onclick="openView('vHome')">
+    <span style="font-size:1.25rem">⌂</span><span id="nlHome">หน้าหลัก</span>
+  </button>
+  <button class="n-btn" id="nbFast" onclick="openView('vFast')">
+    <span style="font-size:1.25rem">☽</span><span id="nlFast">ถือศีลอด</span>
+  </button>
 </nav>
 
+<div class="modal" id="authModal">
+  <div class="m-box">
+    <div style="text-align:center;margin-bottom:10px">
+      <div style="font-size:1.8rem;color:var(--maroon)">☽</div>
+      <h3 style="margin:2px 0;color:var(--maroon)">เข้าสู่ระบบ / บัญชีของฉัน</h3>
+      <div style="font-size:.8rem;color:var(--muted)">ล็อกอินเพื่อบันทึกข้อมูล เวลากดออกข้อมูลไม่หาย</div>
+    </div>
+    <div id="savedAccList" style="margin-bottom:10px"></div>
+    <input type="text" id="authEmail" placeholder="อีเมล หรือ ชื่อผู้ใช้ (เช่น fah@mail.com)" style="margin-bottom:8px">
+    <input type="password" id="authPass" placeholder="รหัสผ่าน (4 ตัวขึ้นไป)" style="margin-bottom:8px">
+    <input type="text" id="authNick" placeholder="ชื่อเล่น (กรณีสมัครใหม่ เช่น Fah ♡)" style="margin-bottom:10px">
+    <button class="btn pri full" onclick="doLogin()">เข้าสู่ระบบ / สมัครใช้งาน</button>
+    <button class="btn full" style="margin-top:6px" onclick="closeModal('authModal')">ใช้งานแบบไม่ล็อกอินไปก่อน</button>
+  </div>
+</div>
+
+<div class="modal" id="pepModal">
+  <div class="m-box">
+    <div class="sec-h"><span>+ เพิ่ม Pepatah ประจำวัน</span><button class="btn" style="padding:2px 8px" onclick="closeModal('pepModal')">✕</button></div>
+    <textarea id="newPepQ" rows="2" placeholder="พิมพ์ข้อคิด / Pepatah (เช่น Sabar itu indah)" style="margin-bottom:8px"></textarea>
+    <input type="text" id="newPepS" placeholder="ความหมาย / เตือนใจตัวเอง" style="margin-bottom:10px">
+    <button class="btn pri full" onclick="addPep()">บันทึก Pepatah</button>
+  </div>
+</div>
+
+<div class="modal" id="bakModal">
+  <div class="m-box">
+    <div class="sec-h"><span>สำรอง / กู้คืนข้อมูลบัญชี</span><button class="btn" style="padding:2px 8px" onclick="closeModal('bakModal')">✕</button></div>
+    <p style="font-size:.82rem;color:var(--muted);margin-top:0">คัดลอกรหัสด้านล่างไปเก็บไว้ในโน้ต เพื่อกู้คืนข้อมูลทั้งหมดเมื่อเปลี่ยนโทรศัพท์</p>
+    <textarea id="bakCode" rows="4" style="font-size:.75rem;margin-bottom:8px"></textarea>
+    <div style="display:flex;gap:6px">
+      <button class="btn pri" style="flex:1" onclick="copyTxt(document.getElementById('bakCode').value)">คัดลอกรหัส</button>
+      <button class="btn soft" style="flex:1" onclick="restoreBak()">กู้คืนจากรหัสที่วาง</button>
+    </div>
+  </div>
+</div>
+
 <script>
-let vD=new Date(),mode='start',sD=null,eD=null;
-const M=['มกราคม','กุมภาพันธ์','มีนาคม','เมษายน','พฤษภาคม','มิถุนายน','กรกฎาคม','สิงหาคม','กันยายน','ตุลาคม','พฤศจิกายน','ธันวาคม'],W=['อา','จ','อ','พ','พฤ','ศ','ส'];
-function goTab(i,b){document.querySelectorAll('.panel').forEach((p,x)=>p.classList.toggle('active',x===i));document.querySelectorAll('.nav-btn').forEach(n=>n.classList.remove('active'));b.classList.add('active');window.scrollTo(0,0)}
+const AVAS=[
+`<svg viewBox="0 0 100 100"><rect width="100" height="100" fill="#f3d6d8"/><path d="M22 95c2-26 14-42 28-42s26 16 28 42z" fill="#9e6b74"/><circle cx="50" cy="44" r="19" fill="#f5d5c8"/><path d="M28 46c0-16 10-26 22-26s22 10 22 26c-4-8-12-12-22-12s-18 4-22 12z" fill="#825059"/><circle cx="43" cy="45" r="2" fill="#3b181c"/><circle cx="57" cy="45" r="2" fill="#3b181c"/><path d="M46 53q4 3 8 0" stroke="#b5656c" stroke-width="2" fill="none"/></svg>`,
+`<svg viewBox="0 0 100 100"><rect width="100" height="100" fill="#fae6e7"/><path d="M20 95c3-28 15-44 30-44s27 16 30 44z" fill="#c47d86"/><circle cx="50" cy="44" r="19" fill="#f7dcd0"/><path d="M27 47c0-17 10-27 23-27s23 10 23 27c-5-9-13-13-23-13s-18 4-23 13z" fill="#a85d67"/><circle cx="43" cy="45" r="2" fill="#3b181c"/><circle cx="57" cy="45" r="2" fill="#3b181c"/><path d="M46 53q4 3 8 0" stroke="#b5656c" stroke-width="2" fill="none"/></svg>`,
+`<svg viewBox="0 0 100 100"><rect width="100" height="100" fill="#eed0d3"/><path d="M20 95c3-28 15-44 30-44s27 16 30 44z" fill="#682028"/><circle cx="50" cy="44" r="19" fill="#f5d5c8"/><path d="M27 47c0-17 10-27 23-27s23 10 23 27c-5-9-13-13-23-13s-18 4-23 13z" fill="#4f151c"/><circle cx="67" cy="58" r="6" fill="#e58c94"/><circle cx="43" cy="45" r="2" fill="#3b181c"/><circle cx="57" cy="45" r="2" fill="#3b181c"/><path d="M46 53q4 3 8 0" stroke="#b5656c" stroke-width="2" fill="none"/></svg>`
+];
+const DEF_PEP=[
+{q:"“Malu bertanya sesat jalan, malu beramal binasa diri.”",s:"อายที่จะถามย่อมหลงทาง อายที่จะทำความดีย่อมขาดทุน"},
+{q:"“Sabar itu separuh daripada iman.”",s:"ความอดทนคือครึ่งหนึ่งของการศรัทธา"},
+{q:"“Di mana ada kemahuan, di situ ada jalan dengan izin Allah.”",s:"ที่ใดมีความตั้งใจ ที่นั่นย่อมมีหนทางด้วยอนุมัติของอัลลอฮ์"},
+{q:"“Sesungguhnya bersama kesulitan itu ada kemudahan.” (อัล-อินชิเราะห์ : 6)",s:"แท้จริงพร้อมกับความยากลำบากนั้น มีความง่ายดายเสมอ"}
+];
+const I18N={
+th:{hi:"สวัสดีค่ะ, ",bless:"ขอให้อัลลอฮ์ทรงประทานความสะดวกในทุกเรื่องนะคะ ♡",ghusl:"อาบน้ำฮะดัส",home:"หน้าหลัก",fast:"ถือศีลอด",sum:"สรุปข้อมูลรอบล่าสุด",sl:"เริ่มมีเลือด",el:"เลือดหยุด",nl:"รอบถัดไปประมาณ",hist:"ประวัติรอบเดือนในบัญชี",ln:"ไทย"},
+ar:{hi:"أهلاً بكِ، ",bless:"يسّر الله لكِ جميع أموركِ ♡",ghusl:"الغسل",home:"الرئيسية",fast:"الصيام",sum:"ملخص آخر دورة",sl:"بداية الدم",el:"نهاية الدم",nl:"الدورة القادمة",hist:"سجل الدورات",ln:"العربية"},
+ms:{hi:"Selamat datang, ",bless:"Semoga Allah permudahkan segala urusanmu ♡",ghusl:"Mandi Wajib",home:"Utama",fast:"Puasa Qada",sum:"Ringkasan Kitaran Terkini",sl:"Mula Haid",el:"Suci / Berhenti",nl:"Anggaran Seterusnya",hist:"Rekod Kitaran",ln:"Melayu"},
+en:{hi:"Welcome, ",bless:"May Allah make all your affairs easy ♡",ghusl:"Ghusl Guide",home:"Home",fast:"Qada Fast",sum:"Latest Cycle Summary",sl:"Period Start",el:"Period End",nl:"Next Estimated",hist:"Cycle History",ln:"English"}
+};
+let db=JSON.parse(localStorage.getItem('uzo_db_v1')||'null')||{currentUser:'guest',users:{guest:{email:'guest',pass:'',name:'Fah ♡',bio:'ขอให้อัลลอฮ์พอพระทัยในตัวฉันค่ะ ♡',ava:2,lang:'th',noti:true,cyc:28,rec:[],qada:0,pep:[]}}};
+(function(){try{const h=JSON.parse(localStorage.getItem('haid_h')||localStorage.getItem('haid_hist')||'[]'),q=parseInt(localStorage.getItem('qada_days')||'0',10);if(h.length&&!db.users.guest.rec.length)db.users.guest.rec=h;if(q&&!db.users.guest.qada)db.users.guest.qada=q}catch(e){}})();
+function saveDB(){localStorage.setItem('uzo_db_v1',JSON.stringify(db))}
+function U(){return db.users[db.currentUser||'guest']||db.users.guest}
+let vD=new Date(),mode='start',sD=null,eD=null,pepIdx=0;
+const M_TH=['มกราคม','กุมภาพันธ์','มีนาคม','เมษายน','พฤษภาคม','มิถุนายน','กรกฎาคม','สิงหาคม','กันยายน','ตุลาคม','พฤศจิกายน','ธันวาคม'],W_TH=['อา','จ','อ','พ','พฤ','ศ','ส'];
+function openView(id){document.querySelectorAll('.view').forEach(v=>v.classList.remove('on'));document.getElementById(id).classList.add('on');['nbGhusl','nbHome','nbFast'].forEach(b=>document.getElementById(b).classList.remove('on'));if(id==='vGhusl')document.getElementById('nbGhusl').classList.add('on');if(id==='vHome')document.getElementById('nbHome').classList.add('on');if(id==='vFast')document.getElementById('nbFast').classList.add('on');window.scrollTo(0,0)}
+function closeModal(id){document.getElementById(id).classList.remove('on')}
+function renderUser(){
+const u=U(),L=I18N[u.lang]||I18N.th;
+document.getElementById('tBless').textContent=L.bless;
+document.getElementById('topGreet').textContent=L.hi+u.name;
+document.getElementById('topBio').textContent=u.bio;
+document.getElementById('topAva').innerHTML=AVAS[u.ava||0];
+document.getElementById('profAva').innerHTML=AVAS[u.ava||0];
+document.getElementById('profName').textContent=u.name;
+document.getElementById('profEmail').textContent=u.email==='guest'?'ยังไม่เข้าสู่ระบบ (โหมดผู้เยี่ยมชม)':u.email;
+document.getElementById('profBioShow').textContent=u.bio;
+document.getElementById('accBadge').textContent=u.email==='guest'?'เข้าสู่ระบบ':u.name;
+document.getElementById('authActionBtn').textContent=u.email==='guest'?'เข้าสู่ระบบ / สมัครบัญชีเพื่อจำข้อมูล':'ออกจากระบบ (ข้อมูลจะยังอยู่)';
+document.getElementById('inName').value=u.name;
+document.getElementById('inBio').value=u.bio;
+document.getElementById('cIn').value=u.cyc||28;
+document.getElementById('nlGhusl').textContent=L.ghusl;
+document.getElementById('nlHome').textContent=L.home;
+document.getElementById('nlFast').textContent=L.fast;
+document.getElementById('tSum').textContent=L.sum;
+document.getElementById('tStartL').textContent=L.sl;
+document.getElementById('tEndL').textContent=L.el;
+document.getElementById('tNextL').textContent=L.nl;
+document.getElementById('tHist').textContent=L.hist;
+document.getElementById('curLangLbl').textContent=L.ln;
+document.getElementById('notiSw').classList.toggle('on',!!u.noti);
+document.getElementById('qNum').textContent=(u.qada||0)+' วัน';
+document.getElementById('avaPick').innerHTML=AVAS.map((s,i)=>`<div class="ava-opt ${u.ava===i?'on':''}" onclick="pickAva(${i})"><div style="width:52px;height:52px;margin:0 auto;border-radius:50%;overflow:hidden">${s}</div></div>`).join('');
+renderPep();drawHist();drawCal();
+}
+function pickAva(i){U().ava=i;saveDB();renderUser()}
+function saveProf(){const u=U();u.name=document.getElementById('inName').value.trim()||'Fah ♡';u.bio=document.getElementById('inBio').value.trim()||'ขอให้อัลลอฮ์พอพระทัยในตัวฉันค่ะ ♡';saveDB();renderUser();alert('บันทึกโปรไฟล์เรียบร้อยแล้วค่ะ ♡')}
+function setLang(l){U().lang=l;saveDB();renderUser()}
+function toggleNoti(){U().noti=!U().noti;saveDB();renderUser()}
+function handleAuthBtn(){if(U().email==='guest')openAuthModal();else{db.currentUser='guest';saveDB();renderUser();openAuthModal()}}
+function openAuthModal(){const list=Object.values(db.users).filter(x=>x.email!=='guest');document.getElementById('savedAccList').innerHTML=list.length?`<div style="font-size:.78rem;font-weight:700;margin-bottom:4px">บัญชีที่บันทึกไว้ในเครื่อง (แตะเพื่อเข้าใช้งาน):</div>`+list.map(x=>`<div class="row-item" style="margin-top:4px;padding:8px 10px" onclick="quickLogin('${x.email}')"><span><strong>${x.name}</strong> (${x.email})</span><span style="color:var(--maroon);font-weight:700">เข้าใช้ ›</span></div>`).join(''):'';document.getElementById('authModal').classList.add('on')}
+function quickLogin(em){db.currentUser=em;saveDB();closeModal('authModal');renderUser()}
+function doLogin(){const em=document.getElementById('authEmail').value.trim().toLowerCase(),pw=document.getElementById('authPass').value.trim(),nk=document.getElementById('authNick').value.trim();if(!em)return alert('กรุณากรอกอีเมลหรือชื่อผู้ใช้');if(db.users[em]){if(db.users[em].pass&&db.users[em].pass!==pw)return alert('รหัสผ่านไม่ถูกต้อง');db.currentUser=em}else{db.users[em]={email:em,pass:pw,name:nk||'Fah ♡',bio:'ขอให้อัลลอฮ์พอพระทัยในตัวฉันค่ะ ♡',ava:2,lang:U().lang||'th',noti:true,cyc:28,rec:[],qada:0,pep:[]};db.currentUser=em}saveDB();closeModal('authModal');renderUser()}
+function allPep(){return[...(U().pep||[]),...DEF_PEP]}
+function renderPep(){const l=allPep(),p=l[pepIdx%l.length];document.getElementById('pepText').textContent=p.q;document.getElementById('pepSub').textContent=p.s}
+function nextPep(){pepIdx++;renderPep()}
+function openPepModal(){document.getElementById('pepModal').classList.add('on')}
+function addPep(){const q=document.getElementById('newPepQ').value.trim(),s=document.getElementById('newPepS').value.trim();if(!q)return alert('พิมพ์ข้อความ Pepatah ก่อนบันทึก');U().pep=U().pep||[];U().pep.unshift({q:`“${q}”`,s:s||'Pepatah ประจำตัวของฉัน'});pepIdx=0;saveDB();closeModal('pepModal');document.getElementById('newPepQ').value='';document.getElementById('newPepS').value='';renderPep()}
 function setMode(m){mode=m;document.getElementById('mStart').classList.toggle('on',m==='start');document.getElementById('mEnd').classList.toggle('on',m==='end')}
-function iso(d,end){const p=n=>String(n).padStart(2,'0');return `${d.getFullYear()}-${p(d.getMonth()+1)}-${p(d.getDate())}T${end?'23:59':'08:00'}`}
 function moveM(s){vD.setMonth(vD.getMonth()+s);drawCal()}
-function goNow(){vD=new Date();drawCal()}
+function updCyc(){U().cyc=parseInt(document.getElementById('cIn').value,10)||28;saveDB();updSum()}
+function clrSel(){sD=eD=null;setMode('start');updSum();drawCal()}
 function drawCal(){
-  const y=vD.getFullYear(),m=vD.getMonth();
-  document.getElementById('mTitle').textContent=`${M[m]} ${y+543}`;
-  const g=document.getElementById('calGrid');
-  g.innerHTML=W.map(w=>`<div class="dow">${w}</div>`).join('');
-  const f=new Date(y,m,1).getDay(),tot=new Date(y,m+1,0).getDate(),td=new Date().toDateString();
-  const cv=parseInt(document.getElementById('cIn').value,10)||28;
-  const pr=sD?new Date(sD.getFullYear(),sD.getMonth(),sD.getDate()+cv):null;
-  for(let i=0;i<f;i++)g.innerHTML+='<div class="day empty"></div>';
-  for(let d=1;d<=tot;d++){
-    const c=new Date(y,m,d);let cl='day';
-    if(c.toDateString()===td)cl+=' today';
-    if(sD&&!eD&&c.toDateString()===sD.toDateString())cl+=' haid';
-    if(sD&&eD){
-      const s0=new Date(sD.getFullYear(),sD.getMonth(),sD.getDate()),e0=new Date(eD.getFullYear(),eD.getMonth(),eD.getDate()),df=Math.floor((c-s0)/86400000);
-      if(c>=s0&&c<=e0)cl+=(df<15)?' haid':' isti';
-      else if(c>e0&&Math.floor((c-e0)/86400000)<=15)cl+=' tuhr';
-    }
-    if(pr&&c.toDateString()===pr.toDateString())cl+=' pred';
-    const el=document.createElement('div');el.className=cl;el.textContent=d;
-    el.onclick=()=>{if(mode==='start'){sD=c;document.getElementById('sIn').value=iso(c,0);setMode('end')}else{eD=c;document.getElementById('eIn').value=iso(c,1);setMode('start')}calc()};
-    g.appendChild(el);
-  }
+const y=vD.getFullYear(),m=vD.getMonth();
+document.getElementById('mTitle').textContent=`${M_TH[m]} ${y+543}`;
+const g=document.getElementById('calGrid');
+g.innerHTML=W_TH.map(w=>`<div class="dow">${w}</div>`).join('');
+const f=new Date(y,m,1).getDay(),tot=new Date(y,m+1,0).getDate(),td=new Date().toDateString(),cv=U().cyc||28,pr=sD?new Date(sD.getFullYear(),sD.getMonth(),sD.getDate()+cv):null;
+for(let i=0;i<f;i++)g.innerHTML+='<div></div>';
+for(let d=1;d<=tot;d++){
+const c=new Date(y,m,d);let cl='day';
+if(c.toDateString()===td)cl+=' today';
+if(sD&&!eD&&c.toDateString()===sD.toDateString())cl+=' haid';
+if(sD&&eD){const df=Math.floor((c-sD)/86400000);if(c>=sD&&c<=eD)cl+=(df<15)?' haid':' isti';else if(c>eD&&Math.floor((c-eD)/86400000)<=15)cl+=' tuhr'}
+if(pr&&c.toDateString()===pr.toDateString())cl+=' pred';
+const el=document.createElement('div');el.className=cl;el.textContent=d;
+el.onclick=()=>{if(mode==='start'){sD=c;eD=null;setMode('end')}else{if(sD&&c<sD){eD=sD;sD=c}else eD=c;setMode('start')}updSum();drawCal()};
+g.appendChild(el);
 }
-function calc(){
-  const sv=document.getElementById('sIn').value,ev=document.getElementById('eIn').value,cv=parseInt(document.getElementById('cIn').value,10)||28,pv=document.getElementById('pIn').value,bx=document.getElementById('resBox');
-  if(sv)sD=new Date(sv);if(ev)eD=new Date(ev);drawCal();
-  if(!sv||!ev){bx.innerHTML='';return}
-  const s=new Date(sv),e=new Date(ev);
-  if(e<=s){bx.innerHTML='<div class="res dark"><strong>เวลาไม่ถูกต้อง:</strong> เวลาที่หยุดต้องมาหลังเวลาที่เริ่ม</div>';return}
-  const h=(e-s)/3600000,d=h/24,dt=`${Math.floor(d)} วัน ${Math.round((d-Math.floor(d))*24)} ชม.`;
-  const fmt=x=>x.toLocaleDateString('th-TH',{day:'numeric',month:'short',year:'numeric'});
-  let t='',ds='',ls=[],dk=0;
-  if(h<24){dk=1;t='ไม่ถึงเกณฑ์หัยฎ์ (อิสติฮาเฎาะฮ์)';ds=`ระยะเวลา ${dt} น้อยกว่า 24 ชม. ยังต้องละหมาดและถือศีลอดตามปกติ`}
-  else if(d<=15){t='เข้าเกณฑ์หัยฎ์ (ประจำเดือน)';ds=`ระยะเวลา ${dt} อยู่ในเกณฑ์ 24 ชม. ถึง 15 วัน`;ls.push('งดละหมาดและศีลอด (รอมฎอนต้องชดใช้ ละหมาดไม่ต้องชดใช้)','เลือดหยุดสนิทแล้วให้อาบน้ำฆุสลฺก่อนกลับมาละหมาด',`คาดการณ์รอบถัดไป: <strong>${fmt(new Date(s.getTime()+cv*86400000))}</strong>`,`ช่วงสะอาด 15 วันครบวันที่: <strong>${fmt(new Date(e.getTime()+15*86400000))}</strong>`)}
-  else{dk=1;t='เกิน 15 วัน (เข้าข่ายอิสติฮาเฎาะฮ์)';ds=`ระยะเวลา ${dt} เกินระยะสูงสุดของหัยฎ์ ควรสอบถามผู้รู้เพื่อแยกตามรอบเดิมหรือสีเลือด`}
-  if(pv){const g=(s-new Date(pv))/86400000;if(g>0&&g<15)ls.push(`<strong>เตือน:</strong> ช่วงสะอาดจากรอบก่อนห่างเพียง ${g.toFixed(1)} วัน (ไม่ครบ 15 วัน)`)}
-  bx.innerHTML=`<div class="res ${dk?'dark':''}"><strong>${t}</strong><p style="margin:4px 0;font-size:.92rem">${ds}</p>${ls.length?'<ul><li>'+ls.join('</li><li>')+'</li></ul>':''}</div>`;
 }
-function clrF(){sD=eD=null;['sIn','eIn','pIn'].forEach(i=>document.getElementById(i).value='');document.getElementById('resBox').innerHTML='';setMode('start');drawCal()}
-function getH(){try{return JSON.parse(localStorage.getItem('haid_h')||'[]')}catch(e){return[]}}
-function saveH(){const sv=document.getElementById('sIn').value,ev=document.getElementById('eIn').value;if(!sv||!ev)return alert('เลือกวันเริ่มและวันหยุดก่อนบันทึก');const h=getH();h.unshift({s:sv,e:ev});try{localStorage.setItem('haid_h',JSON.stringify(h.slice(0,10)))}catch(e){}drawH()}
-function delH(i){const h=getH();h.splice(i,1);try{localStorage.setItem('haid_h',JSON.stringify(h))}catch(e){}drawH()}
-function drawH(){const h=getH(),el=document.getElementById('hList');if(!h.length){el.textContent='ยังไม่มีประวัติการบันทึก';return}const fmt=s=>new Date(s).toLocaleDateString('th-TH',{day:'numeric',month:'short',year:'2-digit'});el.innerHTML=h.map((x,i)=>`<div class="hist-item"><span>เริ่ม <strong>${fmt(x.s)}</strong> — หยุด <strong>${fmt(x.e)}</strong> (${((new Date(x.e)-new Date(x.s))/86400000).toFixed(1)} วัน)</span><button class="btn" style="padding:3px 9px;font-size:.78rem" onclick="delH(${i})">ลบ</button></div>`).join('')}
-drawCal();drawH();
+function updSum(){
+const fmt=d=>d.toLocaleDateString('th-TH',{day:'numeric',month:'short',year:'2-digit'});
+document.getElementById('sumS').textContent=sD?fmt(sD):'-';
+document.getElementById('sumE').textContent=eD?fmt(eD):'-';
+const cv=U().cyc||28;
+document.getElementById('sumN').textContent=sD?fmt(new Date(sD.getFullYear(),sD.getMonth(),sD.getDate()+cv)):'-';
+const nt=document.getElementById('calcNote');
+if(sD&&eD){const days=Math.floor((eD-sD)/86400000)+1;nt.innerHTML=days<=15?`✓ ระยะเวลา <strong>${days} วัน</strong> เข้าเกณฑ์หัยฎ์ (งดละหมาด/ศีลอด หยุดสนิทแล้วอาบน้ำฆุสลฺ)`:`⚠️ ระยะเวลา <strong>${days} วัน</strong> เกิน 15 วัน (ส่วนที่เกินเข้าข่ายอิสติฮาเฎาะฮ์)`}
+else nt.textContent='แตะเลือกวันเริ่มและวันหยุดบนปฏิทินเพื่อคำนวณ';
+}
+function saveRec(){if(!sD||!eD)return alert('กรุณาจิ้มเลือกวันเริ่มและวันหยุดบนปฏิทินก่อนบันทึก');U().rec=U().rec||[];U().rec.unshift({s:sD.toISOString(),e:eD.toISOString()});saveDB();drawHist();alert('บันทึกข้อมูลลงบัญชีเรียบร้อยแล้ว ♡')}
+function delRec(i){U().rec.splice(i,1);saveDB();drawHist()}
+function drawHist(){const r=U().rec||[],el=document.getElementById('hList');if(!r.length){el.textContent='ยังไม่มีประวัติการบันทึก';return}const fmt=s=>new Date(s).toLocaleDateString('th-TH',{day:'numeric',month:'short',year:'2-digit'});el.innerHTML=r.map((x,i)=>{const d=Math.max(1,Math.round((new Date(x.e)-new Date(x.s))/86400000)+1);return`<div class="row-item" style="cursor:default"><span>เริ่ม <strong>${fmt(x.s)}</strong> — หยุด <strong>${fmt(x.e)}</strong> (${d} วัน)</span><button class="btn" style="padding:2px 8px;font-size:.75rem" onclick="delRec(${i})">ลบ</button></div>`}).join('')}
+function setQ(n){U().qada=Math.max(0,(U().qada||0)+n);saveDB();renderUser()}
+function editQ(){const v=prompt('ใส่จำนวนวันที่ต้องชดศีลอดทั้งหมด:',U().qada||0);if(v!==null&&!isNaN(v)&&v.trim()!==''){U().qada=Math.max(0,parseInt(v,10));saveDB();renderUser()}}
+const GHUSL_DATA=[
+`<div class="sec-h"><span>ดุอาอ์และคำเนียตอาบน้ำฮะดัสใหญ่</span></div><div style="font-size:.8rem;font-weight:700;color:var(--muted)">คำเนียตอาบน้ำยกฮะดัสใหญ่</div><div class="arab">نَوَيْتُ الْغُسْلَ لِرَفْعِ الْحَدَثِ الْأَكْبَرِ لِلَّهِ تَعَالَى</div><div style="font-size:.84rem;margin-bottom:10px"><strong>อ่านว่า:</strong> นะวัยตุล ฆุสละ ลิร็อฟอิล หะดะษิล อักบะริ ลิลลาฮิ ตะอาลา<br><em>“ข้าพเจ้าตั้งเจตนาอาบน้ำเพื่อยกฮะดัษใหญ่ เพื่ออัลลอฮ์ตะอาลา”</em></div><div style="font-size:.8rem;font-weight:700;color:var(--muted)">ดุอาอ์หลังอาบน้ำเสร็จ (ดุอาอ์หลังน้ำละหมาด)</div><div class="arab">أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ</div>`,
+`<div class="sec-h"><span>ข้อห้ามขณะมีฮะดัสใหญ่ (มีหัยฎ์)</span></div><ul style="margin:0;padding-left:1.2em;font-size:.9rem"><li>ห้ามละหมาดทุกประเภท (ไม่ต้องละหมาดชดใช้)</li><li>ห้ามถือศีลอด (รอมฎอนต้องถือศีลอดชดใช้)</li><li>ห้ามฏอวาฟรอบกะอ์บะฮ์</li><li>ห้ามสัมผัสหรือแบกคัมภีร์อัลกุรอาน (มุศหัฟ)</li><li>ห้ามเปล่งเสียงอ่านอัลกุรอานโดยเจตนาอ่านกุรอาน (ฟังหรือซิกิรได้)</li><li>ห้ามหยุดพักหรือนั่งในมัสยิด</li></ul>`,
+`<div class="sec-h"><span>สิ่งที่มักโรห์ (ควรหลีกเลี่ยงขณะอาบน้ำ)</span></div><ul style="margin:0;padding-left:1.2em;font-size:.9rem"><li>ใช้น้ำฟุ่มเฟือยเกินความจำเป็น</li><li>อาบน้ำในน้ำนิ่งที่ขังอยู่ไม่ไหลเวียน</li><li>พูดคุยเรื่องทางโลกโดยไม่จำเป็นขณะอาบน้ำ</li><li>ไม่ล้างมือและอวัยวะเพศก่อนตักน้ำอาบ</li></ul>`,
+`<div class="sec-h"><span>วายิบ (รุก่น) และ สุนนะห์</span></div><div style="font-weight:700;color:var(--maroon);font-size:.88rem">รุก่น 2 ข้อ (ขาดไม่ได้):</div><ol style="margin:4px 0 10px;padding-left:1.2em;font-size:.88rem"><li>ตั้งเจตนา (เหนียต) พร้อมน้ำแรกที่สัมผัสร่างกาย</li><li>ให้น้ำไหลทั่วร่างกาย โคนผม ซอกเล็บ และจุดอับชื้นทั้งหมด</li></ol><div style="font-weight:700;color:var(--maroon);font-size:.88rem">เช็กลิสต์สุนนะห์:</div><label class="chk"><input type="checkbox"> กล่าวบิสมิลลาฮ์ และล้างมือ 3 ครั้ง</label><label class="chk"><input type="checkbox"> ล้างทำความสะอาดอวัยวะเพศด้วยมือซ้าย</label><label class="chk"><input type="checkbox"> อาบน้ำละหมาดให้สมบูรณ์ก่อนรดน้ำทั่วตัว</label><label class="chk"><input type="checkbox"> สางผมและรดน้ำศีรษะ 3 ครั้ง ตามด้วยซีกขวาและซีกซ้าย</label>`
+];
+function gTab(i,b){document.querySelectorAll('.g4-btn').forEach(x=>x.classList.remove('on'));b.classList.add('on');document.getElementById('gBody').innerHTML=GHUSL_DATA[i]}
+function copyTxt(t){navigator.clipboard?.writeText(t);alert('คัดลอกข้อความเรียบร้อยแล้ว ♡')}
+function openBackupModal(){document.getElementById('bakCode').value=btoa(unescape(encodeURIComponent(JSON.stringify(db))));document.getElementById('bakModal').classList.add('on')}
+function restoreBak(){try{const raw=document.getElementById('bakCode').value.trim(),parsed=JSON.parse(decodeURIComponent(escape(atob(raw))));if(parsed&&parsed.users){db=parsed;saveDB();renderUser();closeModal('bakModal');alert('กู้คืนข้อมูลบัญชีเรียบร้อยแล้ว ♡')}}catch(e){alert('รหัสสำรองไม่ถูกต้อง กรุณาตรวจสอบอีกครั้ง')}}
+gTab(0,document.querySelector('.g4-btn'));
+renderUser();
 </script>
 </body>
 </html>
