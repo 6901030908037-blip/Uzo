@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ปฏิทินนับรอบประจำเดือน (หัยฎ์) และคู่มือมุสลิมะฮ์</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Thai:wght@600;700&family=Sarabun:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#ffffff;--soft:#fef2f2;--rose:#fee2e2;--rose-b:#fca5a5;--red:#b91c1c;--red-d:#7f1d1d;--ink:#141414;--muted:#525252;--line:#e5e5e5}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Sarabun",sans-serif;font-size:16px;line-height:1.65}
+.wrap{max-width:820px;margin:0 auto;padding:20px 14px 48px}
+header{text-align:center;border-bottom:2px solid var(--ink);padding-bottom:18px;margin-bottom:20px}
+.badge{display:inline-block;background:var(--soft);color:var(--red);border:1px solid var(--rose-b);padding:3px 12px;border-radius:99px;font-size:.85rem;font-weight:600;margin-bottom:8px}
+h1,h2,h3{font-family:"Noto Serif Thai",serif;margin:0 0 .45em;line-height:1.35}
+h1{font-size:clamp(1.5rem,5vw,2.1rem);color:var(--ink)}
+h1 span{color:var(--red)}
+h2{font-size:1.25rem;color:var(--red-d)}
+h3{font-size:1.05rem;color:var(--ink)}
+.sub{color:var(--muted);max-width:56ch;margin:0 auto;font-size:.95rem}
+.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:20px}
+.tab{padding:11px 8px;border:1.5px solid var(--ink);border-radius:10px;background:#fff;color:var(--ink);font:inherit;font-weight:700;font-size:.9rem;cursor:pointer;transition:.15s}
+.tab.active{background:var(--red);border-color:var(--red);color:#fff}
+.panel{display:none}.panel.active{display:block}
+.card{background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:18px;margin-bottom:16px}
+.card.pink{background:var(--soft);border-color:var(--rose-b)}
+.cal-head{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.cal-nav{display:flex;align-items:center;gap:6px}
+.btn{font:inherit;font-weight:600;padding:8px 14px;border-radius:8px;border:1.5px solid var(--ink);background:#fff;color:var(--ink);cursor:pointer;font-size:.9rem}
+.btn.red{background:var(--red);border-color:var(--red);color:#fff}
+.btn.active-mode{background:var(--ink);color:#fff}
+.mode-bar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px;padding:10px;background:var(--soft);border-radius:10px;align-items:center;justify-content:space-between}
+.grid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center}
+.dow{font-weight:700;font-size:.82rem;color:var(--muted);padding:6px 0}
+.day{aspect-ratio:1/1;min-height:40px;border:1px solid var(--line);border-radius:8px;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;cursor:pointer;font-weight:600;font-size:.92rem;position:relative}
+.day.empty{border:0;background:transparent;cursor:default}
+.day.today{border:2px solid var(--ink)}
+.day.haid{background:var(--red);color:#fff;border-color:var(--red-d)}
+.day.isti{background:var(--rose);color:var(--red-d);border:1.5px dashed var(--red)}
+.day.tuhr{background:#fafafa;border:1.5px dashed #737373}
+.day.pred::after{content:"";width:6px;height:6px;border-radius:50%;background:var(--red);position:absolute;bottom:4px}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:.82rem;margin-top:12px;color:var(--muted)}
+.legend span{display:inline-flex;align-items:center;gap:5px}
+.dot{width:13px;height:13px;border-radius:4px;display:inline-block}
+.form-grid{display:grid;grid-template-columns:1fr;gap:12px;margin-top:12px}
+@media(min-width:600px){.form-grid{grid-template-columns:1fr 1fr}}
+label{display:grid;gap:4px;font-weight:600;font-size:.9rem}
+input{font:inherit;padding:9px 10px;border:1.5px solid #d4d4d4;border-radius:8px;width:100%}
+.res{margin-top:14px;padding:15px;border-radius:10px;border-left:5px solid var(--red);background:var(--soft)}
+.res.dark{border-left-color:var(--ink);background:#f5f5f5}
+.res ul{margin:6px 0 0;padding-left:1.2em}
+table{width:100%;border-collapse:collapse;font-size:.92rem}
+th,td{padding:9px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:var(--soft);color:var(--red-d)}
+.arab{font-size:1.35rem;font-weight:700;text-align:center;background:var(--soft);border:1px solid var(--rose-b);border-radius:10px;padding:12px;margin:10px 0;color:var(--red-d)}
+.chk{display:flex;align-items:flex-start;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);cursor:pointer;font-weight:400}
+.chk input{width:18px;height:18px;margin-top:3px;accent-color:var(--red)}
+.colors{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px;margin-top:10px}
+.c-box{border:1px solid var(--line);border-radius:8px;padding:10px;text-align:center;font-size:.86rem}
+.swatch{height:22px;border-radius:5px;margin-bottom:6px;border:1px solid #d4d4d4}
+details{border-bottom:1px solid var(--line);padding:10px 0}
+summary{font-weight:700;cursor:pointer}
+details p{margin:6px 0 0;color:var(--muted)}
+.hist-item{display:flex;justify-content:space-between;align-items:center;padding:8px 10px;border:1px solid var(--line);border-radius:8px;margin-top:8px;font-size:.9rem}
+footer{text-align:center;margin-top:28px;padding-top:16px;border-top:1.5px solid var(--ink);font-size:.85rem;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="badge">ตามทัศนะมัซฮับชาฟีอีย์ (الشافعية)</div>
+  <h1>ปฏิทินนับรอบประจำเดือน <span>(หัยฎ์)</span> และคู่มือมุสลิมะฮ์</h1>
+  <p class="sub">เครื่องมือช่วยคำนวณระยะเวลาหัยฎ์ ช่วงสะอาด (ฏุฮ์รฺ) เกณฑ์อิสติฮาเฎาะฮ์ พร้อมขั้นตอนการอาบน้ำยกฮะดัษใหญ่ (ฆุสลฺ)</p>
+</header>
+
+<div class="tabs">
+  <button class="tab active" onclick="showTab(0,this)">1. ปฏิทิน & คำนวณ</button>
+  <button class="tab" onclick="showTab(1,this)">2. การอาบน้ำฮะดัษ</button>
+  <button class="tab" onclick="showTab(2,this)">3. ความรู้ & อิสติฮาเฎาะฮ์</button>
+</div>
+
+<!-- TAB 1 -->
+<div class="panel active" id="p0">
+  <div class="card">
+    <div class="cal-head">
+      <h2 style="margin:0">ปฏิทินนับรอบเดือน</h2>
+      <div class="cal-nav">
+        <button class="btn" onclick="moveMonth(-1)">◀</button>
+        <strong id="mTitle" style="min-width:130px;text-align:center"></strong>
+        <button class="btn" onclick="moveMonth(1)">▶</button>
+        <button class="btn" onclick="goToday()">วันนี้</button>
+      </div>
+    </div>
+    <div class="mode-bar">
+      <span style="font-size:.88rem;font-weight:600">แตะเลือกวันบนปฏิทิน:</span>
+      <div>
+        <button class="btn active-mode" id="mStart" onclick="setMode('start')">วันเริ่มมีเลือด</button>
+        <button class="btn" id="mEnd" onclick="setMode('end')">วันเลือดหยุด</button>
+      </div>
+    </div>
+    <div class="grid" id="calGrid"></div>
+    <div class="legend">
+      <span><i class="dot" style="background:var(--red)"></i> หัยฎ์ (ไม่เกิน 15 วัน)</span>
+      <span><i class="dot" style="background:var(--rose);border:1px dashed var(--red)"></i> เกิน 15 วัน (ตรวจอิสติฮาเฎาะฮ์)</span>
+      <span><i class="dot" style="background:#fafafa;border:1px dashed #737373"></i> ช่วงสะอาดขั้นต่ำ 15 วัน</span>
+      <span><i class="dot" style="background:#fff;border:1px solid #ccc;position:relative"><b style="color:var(--red);position:absolute;top:-5px;left:3px">•</b></i> คาดการณ์รอบถัดไป</span>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>คำนวณละเอียด (ระบุเวลาได้)</h2>
+    <div class="form-grid">
+      <label>วันและเวลาที่เลือดเริ่มออก<input type="datetime-local" id="sInput" onchange="calc()"></label>
+      <label>วันและเวลาที่เลือดหยุด<input type="datetime-local" id="eInput" onchange="calc()"></label>
+      <label>รอบเดือนปกติของคุณ (วัน)<input type="number" id="cInput" value="28" min="15" max="60" onchange="calc()"></label>
+      <label>วันหยุดหัยฎ์ครั้งก่อน (ถ้ามี)<input type="datetime-local" id="pInput" onchange="calc()"></label>
+    </div>
+    <div style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap">
+      <button class="btn red" onclick="calc()">คำนวณผล</button>
+      <button class="btn" onclick="saveHist()">บันทึกรอบนี้ลงเครื่อง</button>
+      <button class="btn" onclick="clearForm()">ล้างค่า</button>
+    </div>
+    <div id="resultBox"></div>
+  </div>
+
+  <div class="card">
+    <h3>ประวัติที่บันทึกไว้ในเครื่องนี้</h3>
+    <div id="histList" style="color:var(--muted);font-size:.9rem">ยังไม่มีประวัติการบันทึก</div>
+  </div>
+</div>
+
+<!-- TAB 2 -->
+<div class="panel" id="p1">
+  <div class="card pink">
+    <h2>รุก่น (องค์ประกอบบังคับ) ของการอาบน้ำฆุสลฺ</h2>
+    <p>ตามทัศนะมัซฮับชาฟีอีย์ การอาบน้ำยกฮะดัษใหญ่ (หลังหมดหัยฎ์หรือนิฟาส) จะสมบูรณ์เมื่อครบ 2 ประการนี้:</p>
+    <ol>
+      <li><strong>การเหนียต (ตั้งเจตนาในใจ):</strong> ต้องตั้งเจตนาพร้อมกับขณะที่น้ำเริ่มสัมผัสส่วนแรกของร่างกาย</li>
+      <li><strong>การให้น้ำไหลผ่านทั่วร่างกายและเส้นผมทุกเส้น:</strong> ต้องมั่นใจว่าน้ำเข้าถึงผิวหนังทุกส่วน ซอกพับ ใต้เล็บ ใบหู และโคนผมทั้งหมด</li>
+    </ol>
+    <div class="arab">نَوَيْتُ الْغُسْلَ لِرَفْعِ الْحَدَثِ الْأَكْبَرِ لِلَّهِ تَعَالَى</div>
+    <p style="text-align:center;font-size:.92rem"><strong>คำอ่าน:</strong> นะวัยตุล ฆุสละ ลิร็อฟอิล หะดะษิล อักบะริ ลิลลาฮิ ตะอาลา<br><em>"ข้าพเจ้าตั้งเจตนาอาบน้ำเพื่อยกฮะดัษใหญ่ เพื่ออัลลอฮ์ตะอาลา"</em></p>
+  </div>
+
+  <div class="card">
+    <h3>จุดที่มักพลาดตามทัศนะชาฟีอีย์</h3>
+    <ul>
+      <li><strong>สิ่งกีดขวางน้ำ:</strong> ต้องล้างสีทาเล็บ กาวติดเล็บ เครื่องสำอางกันน้ำ หรือคราบแป้ง/สีที่ติดผิวออกให้หมดก่อนอาบน้ำ</li>
+      <li><strong>ผมที่หนาหรือมัดไว้:</strong> ต้องแกะผมที่มัดหรือถักเปียออก และใช้นิ้วสางน้ำให้เปียกทั่วถึงหนังศีรษะและโคนผมทุกเส้น</li>
+      <li><strong>การเสียน้ำละหมาดระหว่างอาบ:</strong> หากอาบน้ำยกฮะดัษเสร็จแล้ว เผลอใช้ฝ่ามือหรือนิ้วด้านในสัมผัสอวัยวะเพศของตนเองโดยตรง ถือว่าเสียน้ำละหมาด (ต้องอาบน้ำละหมาดใหม่ก่อนละหมาด แต่การอาบน้ำฆุสลฺยังคงใช้ได้)</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h3>เช็กลิสต์สุนนะฮ์ในการอาบน้ำฆุสลฺ (10 ขั้นตอน)</h3>
+    <label class="chk"><input type="checkbox"> 1. กล่าว บิสมิลลาฮ์ (بِسْمِ اللَّهِ) ก่อนเริ่ม</label>
+    <label class="chk"><input type="checkbox"> 2. ล้างฝ่ามือทั้งสองข้าง 3 ครั้งก่อนจุ่มลงในภาชนะตักน้ำ</label>
+    <label class="chk"><input type="checkbox"> 3. ล้างทำความสะอาดอวัยวะเพศและคราบสกปรกด้วยมือซ้าย</label>
+    <label class="chk"><input type="checkbox"> 4. อาบน้ำละหมาดให้สมบูรณ์เหมือนก่อนละหมาด (และเหนียตอาบน้ำละหมาดสุนนะฮ์)</label>
+    <label class="chk"><input type="checkbox"> 5. สางผมและรดน้ำลงบนศีรษะ 3 ครั้ง พร้อมเริ่มเหนียตยกฮะดัษใหญ่</label>
+    <label class="chk"><input type="checkbox"> 6. รดน้ำซีกขวาของร่างกายตั้งแต่ไหล่ลงไปจนถึงเท้า 3 ครั้ง</label>
+    <label class="chk"><input type="checkbox"> 7. รดน้ำซีกซ้ายของร่างกายตั้งแต่ไหล่ลงไปจนถึงเท้า 3 ครั้ง</label>
+    <label class="chk"><input type="checkbox"> 8. ใช้มือถูตามร่างกาย ซอกหู สะดือ และร่องนิ้วเท้า</label>
+    <label class="chk"><input type="checkbox"> 9. หันหน้าไปทางกิบลัตขณะอาบน้ำ (หากอยู่ในที่มิดชิด)</label>
+    <label class="chk"><input type="checkbox"> 10. กล่าวดุอาอ์หลังอาบน้ำละหมาดเมื่อเสร็จสิ้น</label>
+  </div>
+</div>
+
+<!-- TAB 3 -->
+<div class="panel" id="p2">
+  <div class="card">
+    <h2>เกณฑ์ระยะเวลาตามมัซฮับชาฟีอีย์</h2>
+    <table>
+      <tr><th>ประเภท</th><th>สั้นที่สุด</th><th>ส่วนมาก</th><th>นานที่สุด</th></tr>
+      <tr><td><strong>หัยฎ์ (ประจำเดือน)</strong></td><td>24 ชั่วโมง (1 วัน 1 คืน)</td><td>6–7 วัน</td><td>15 วัน 15 คืน</td></tr>
+      <tr><td><strong>ฏุฮ์รฺ (ช่วงสะอาด)</strong></td><td>15 วัน</td><td>ตามรอบแต่ละคน</td><td>ไม่จำกัด</td></tr>
+      <tr><td><strong>นิฟาส (หลังคลอด)</strong></td><td>ชั่วขณะเดียว</td><td>40 วัน</td><td>60 วัน</td></tr>
+    </table>
+    <h3 style="margin-top:16px">5 สีของเลือดหัยฎ์ (เรียงจากเข้มไปอ่อน)</h3>
+    <div class="colors">
+      <div class="c-box"><div class="swatch" style="background:#1c1917"></div><strong>1. สีดำ</strong><br>เข้มที่สุด</div>
+      <div class="c-box"><div class="swatch" style="background:#991b1b"></div><strong>2. สีแดงเข้ม</strong><br>เลือดสด</div>
+      <div class="c-box"><div class="swatch" style="background:#78350f"></div><strong>3. สีน้ำตาล</strong><br>แดงอมน้ำตาล</div>
+      <div class="c-box"><div class="swatch" style="background:#eab308"></div><strong>4. สีเหลือง</strong><br>คล้ายน้ำหนอง</div>
+      <div class="c-box"><div class="swatch" style="background:#d6d3d1"></div><strong>5. สีขุ่น</strong><br>ขาวขุ่นปนแดง</div>
+    </div>
+    <p style="font-size:.88rem;color:var(--muted);margin-top:8px">*ตามทัศนะชาฟีอีย์ ทั้ง 5 สีนี้หากออกในช่วง 15 วันและรวมครบ 24 ชม. นับเป็นเลือดหัยฎ์ทั้งหมด</p>
+  </div>
+
+  <div class="card pink">
+    <h2>เลือดอิสติฮาเฎาะฮ์ (الاستحاضة) คืออะไร?</h2>
+    <p>คือเลือดเสียที่ออกจากช่องคลอดโดย <strong>ไม่เข้าเกณฑ์หัยฎ์หรือนิฟาส</strong> เช่น:</p>
+    <ul>
+      <li>เลือดออกรวมแล้ว <strong>น้อยกว่า 24 ชั่วโมง</strong></li>
+      <li>เลือดออกต่อเนื่อง <strong>เกิน 15 วัน 15 คืน</strong> (ส่วนที่เกินต้องพิจารณาตามรอบเดิมหรือสีเลือด)</li>
+      <li>เลือดออกซ้ำก่อนที่ช่วงสะอาด (ฏุฮ์รฺ) จะครบ 15 วัน</li>
+    </ul>
+    <h3>วิธีปฏิบัติสำหรับผู้มีเลือดอิสติฮาเฎาะฮ์</h3>
+    <ol>
+      <li><strong>ต้องละหมาดและถือศีลอดตามปกติ</strong> (ไม่ยกเว้นเหมือนคนมีหัยฎ์)</li>
+      <li>เมื่อเข้าเวลาละหมาดฟัรฎูแต่ละเวลา ให้ล้างอวัยวะเพศ ซับและใส่ผ้าอนามัยให้เรียบร้อย</li>
+      <li>อาบน้ำละหมาดใหม่ทุกครั้งหลังเข้าเวลาละหมาด (และรีบละหมาดทันที)</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <h2>คำถามที่พบบ่อย</h2>
+    <details><summary>1. เลือดหยุดแล้วกลับมาออกอีกภายใน 15 วัน นับยังไง?</summary><p>หากนับรวมวันที่เลือดออกทั้งหมดแล้วได้ครบ 24 ชั่วโมง และยังไม่เกินกรอบ 15 วันนับตั้งแต่วันแรกที่เริ่มออก ถือว่าเป็นหัยฎ์รอบเดียวกัน (ช่วงวันที่เลือดหยุดตรงกลางก็นับรวมใน 15 วันด้วย)</p></details>
+    <details><summary>2. ตกขาวสีขาวใสหรือสีขาวขุ่นปกติ นับเป็นหัยฎ์ไหม?</summary><p>ตกขาวปกติที่ไม่มีเลือดปน (ไม่ใช่สีเหลืองหรือสีขุ่นของเลือด) ไม่ใช่หัยฎ์ แต่ทำให้เสียน้ำละหมาด ต้องล้างทำความสะอาดและอาบน้ำละหมาดใหม่เมื่อจะละหมาด</p></details>
+    <details><summary>3. ช่วงมีหัยฎ์ อ่านอัลกุรอานหรือฟังอัลกุรอานได้ไหม?</summary><p>ตามทัศนะชาฟีอีย์ ห้ามสัมผัสหรือแบกมุศหัฟ และห้ามเปล่งเสียงอ่านอัลกุรอานโดยเจตนาอ่านเป็นอัลกุรอาน แต่สามารถฟังอัลกุรอาน กล่าวซิกิร อิสติฆฟาร และขอดุอาอ์ได้ตามปกติ</p></details>
+  </div>
+</div>
+
+<footer>เนื้อหานี้เป็นคู่มือเบื้องต้นตามทัศนะมัซฮับชาฟีอีย์ หากมีกรณีเลือดออกผิดปกติซับซ้อน ควรปรึกษาอุสตาซหรือผู้รู้โดยตรง<br>ข้อมูลปฏิทินและประวัติถูกเก็บไว้ในอุปกรณ์ของคุณเท่านั้น</footer>
+</div>
+
+<script>
+let viewDate = new Date(), mode = 'start', sDate = null, eDate = null;
+const months = ['มกราคม','กุมภาพันธ์','มีนาคม','เมษายน','พฤษภาคม','มิถุนายน','กรกฎาคม','สิงหาคม','กันยายน','ตุลาคม','พฤศจิกายน','ธันวาคม'];
+const dows = ['อา','จ','อ','พ','พฤ','ศ','ส'];
+
+function showTab(idx, btn){
+  document.querySelectorAll('.panel').forEach((p,i)=>p.classList.toggle('active', i===idx));
+  document.querySelectorAll('.tab').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+}
+function setMode(m){
+  mode = m;
+  document.getElementById('mStart').classList.toggle('active-mode', m==='start');
+  document.getElementById('mEnd').classList.toggle('active-mode', m==='end');
+}
+function toLocalISO(d, endOfDay){
+  const pad = n => String(n).padStart(2,'0');
+  return `${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}T${endOfDay?'23:59':'08:00'}`;
+}
+function moveMonth(step){ viewDate.setMonth(viewDate.getMonth()+step); renderCal(); }
+function goToday(){ viewDate = new Date(); renderCal(); }
+
+function renderCal(){
+  const y = viewDate.getFullYear(), m = viewDate.getMonth();
+  document.getElementById('mTitle').textContent = `${months[m]} ${y+543}`;
+  const grid = document.getElementById('calGrid');
+  grid.innerHTML = dows.map(d=>`<div class="dow">${d}</div>`).join('');
+  const firstDay = new Date(y, m, 1).getDay();
+  const totalDays = new Date(y, m+1, 0).getDate();
+  const todayStr = new Date().toDateString();
+  const cv = parseInt(document.getElementById('cInput').value,10) || 28;
+  const predStart = sDate ? new Date(sDate.getFullYear(), sDate.getMonth(), sDate.getDate()+cv) : null;
+
+  for(let i=0;i<firstDay;i++) grid.innerHTML += `<div class="day empty"></div>`;
+  for(let d=1; d<=totalDays; d++){
+    const cur = new Date(y, m, d);
+    let cls = 'day';
+    if(cur.toDateString() === todayStr) cls += ' today';
+    if(sDate && !eDate && cur.toDateString() === sDate.toDateString()) cls += ' haid';
+    if(sDate && eDate){
+      const s0 = new Date(sDate.getFullYear(), sDate.getMonth(), sDate.getDate());
+      const e0 = new Date(eDate.getFullYear(), eDate.getMonth(), eDate.getDate());
+      const diff = Math.floor((cur - s0)/86400000);
+      if(cur >= s0 && cur <= e0){
+        cls += (diff < 15) ? ' haid' : ' isti';
+      } else if(cur > e0 && Math.floor((cur - e0)/86400000) <= 15){
+        cls += ' tuhr';
+      }
+    }
+    if(predStart && cur.toDateString() === predStart.toDateString()) cls += ' pred';
+    const cell = document.createElement('div');
+    cell.className = cls;
+    cell.textContent = d;
+    cell.onclick = () => pickDay(cur);
+    grid.appendChild(cell);
+  }
+}
+
+function pickDay(d){
+  if(mode === 'start'){
+    sDate = d;
+    document.getElementById('sInput').value = toLocalISO(d, false);
+    setMode('end');
+  } else {
+    eDate = d;
+    document.getElementById('eInput').value = toLocalISO(d, true);
+    setMode('start');
+  }
+  calc();
+}
+
+function calc(){
+  const sv = document.getElementById('sInput').value;
+  const ev = document.getElementById('eInput').value;
+  const cv = parseInt(document.getElementById('cInput').value,10) || 28;
+  const pv = document.getElementById('pInput').value;
+  const box = document.getElementById('resultBox');
+  if(sv) sDate = new Date(sv);
+  if(ev) eDate = new Date(ev);
+  renderCal();
+  if(!sv || !ev){ box.innerHTML = ''; return; }
+  const s = new Date(sv), e = new Date(ev);
+  if(e <= s){
+    box.innerHTML = `<div class="res dark"><strong>ตรวจสอบเวลาอีกครั้ง:</strong> เวลาที่เลือดหยุดต้องมาหลังเวลาที่เริ่มออก</div>`;
+    return;
+  }
+  const hrs = (e - s)/3600000, days = hrs/24;
+  const dTxt = `${Math.floor(days)} วัน ${Math.round((days-Math.floor(days))*24)} ชั่วโมง`;
+  const fmt = dt => dt.toLocaleDateString('th-TH',{day:'numeric',month:'short',year:'numeric'});
+  let title='', desc='', list=[], dark=false;
+
+  if(hrs < 24){
+    dark = true; title = 'ไม่ถึงเกณฑ์หัยฎ์ (นับเป็นอิสติฮาเฎาะฮ์)';
+    desc = `ระยะเวลา ${dTxt} น้อยกว่า 24 ชั่วโมง ตามทัศนะชาฟีอีย์ยังต้องละหมาดและถือศีลอดตามปกติ`;
+  } else if(days <= 15){
+    title = 'เข้าเกณฑ์หัยฎ์ (ประจำเดือน)';
+    desc = `ระยะเวลา ${dTxt} อยู่ในเกณฑ์ 24 ชั่วโมง ถึง 15 วัน`;
+    list.push('งดละหมาดและงดถือศีลอด (รอมฎอนต้องชดใช้ ละหมาดไม่ต้องชดใช้)');
+    list.push('เมื่อเลือดหยุดสนิท ให้อาบน้ำฆุสลฺก่อนกลับมาละหมาด');
+    list.push(`คาดการณ์รอบถัดไป: ประมาณ <strong>${fmt(new Date(s.getTime()+cv*86400000))}</strong>`);
+    list.push(`ช่วงสะอาดขั้นต่ำ 15 วันจะครบในวันที่: <strong>${fmt(new Date(e.getTime()+15*86400000))}</strong>`);
+  } else {
+    dark = true; title = 'เลือดออกเกิน 15 วัน (เข้าข่ายอิสติฮาเฎาะฮ์)';
+    desc = `ระยะเวลา ${dTxt} เกินระยะสูงสุดของหัยฎ์ ส่วนที่เกินต้องพิจารณาตามรอบเดิม (อาดะฮ์) หรือลักษณะสีเลือด ควรสอบถามผู้รู้`;
+  }
+  if(pv){
+    const p = new Date(pv), gap = (s - p)/86400000;
+    if(gap > 0 && gap < 15) list.push(`<strong>ข้อควรระวัง:</strong> ช่วงสะอาดจากรอบก่อนห่างเพียง ${gap.toFixed(1)} วัน (ไม่ครบ 15 วัน) เลือดรอบนี้อาจไม่นับเป็นหัยฎ์ใหม่`);
+  }
+  box.innerHTML = `<div class="res ${dark?'dark':''}"><h3>${title}</h3><p style="margin:4px 0">${desc}</p>${list.length?'<ul><li>'+list.join('</li><li>')+'</li></ul>':''}</div>`;
+}
+
+function clearForm(){
+  sDate = eDate = null;
+  ['sInput','eInput','pInput'].forEach(id=>document.getElementById(id).value='');
+  document.getElementById('resultBox').innerHTML = '';
+  setMode('start'); renderCal();
+}
+
+function saveHist(){
+  const sv = document.getElementById('sInput').value, ev = document.getElementById('eInput').value;
+  if(!sv || !ev) return alert('กรุณาเลือกวันเริ่มและวันหยุดก่อนบันทึกครับ');
+  const h = JSON.parse(localStorage.getItem('haid_hist')||'[]');
+    h.unshift({s:sv, e:ev});
+  localStorage.setItem('haid_hist', JSON.stringify(h.slice(0,12)));
+  renderHist();
+}
+function delHist(i){
+  const h = JSON.parse(localStorage.getItem('haid_hist')||'[]');
+  h.splice(i,1);
+  localStorage.setItem('haid_hist', JSON.stringify(h));
+  renderHist();
+}
+function renderHist(){
+  const h = JSON.parse(localStorage.getItem('haid_hist')||'[]');
+  const el = document.getElementById('histList');
+  if(!h.length){ el.textContent = 'ยังไม่มีประวัติการบันทึก'; return; }
+  const fmt = s => new Date(s).toLocaleDateString('th-TH',{day:'numeric',month:'short',year:'2-digit'});
+  el.innerHTML = h.map((x,i)=>{
+    const d = ((new Date(x.e)-new Date(x.s))/86400000).toFixed(1);
+    return `<div class="hist-item"><span>เริ่ม <strong>${fmt(x.s)}</strong> — หยุด <strong>${fmt(x.e)}</strong> (${d} วัน)</span><button class="btn" style="padding:3px 9px;font-size:.8rem" onclick="delHist(${i})">ลบ</button></div>`;
+  }).join('');
+}
+
+renderCal(); renderHist();
+</script>
+</body>
+</html>
