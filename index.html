@@ -132,6 +132,29 @@ details p{margin:6px 0 0;color:var(--muted);font-size:.9rem}
     <h3 class="sec-h" style="font-size:1rem"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>ประวัติที่บันทึกในเครื่อง</h3>
     <div id="hList" style="color:var(--muted);font-size:.86rem">ยังไม่มีประวัติการบันทึก</div>
   </div>
+    <div class="card pink">
+    <h3 class="sec-h" style="font-size:1rem"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>บันทึกถือศีลอดชดใช้ (กอฎออ์รอมฎอน)</h3>
+    <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap">
+      <div>
+        <div style="font-size:.85rem;color:var(--muted)">จำนวนวันที่ต้องชดใช้คงเหลือ</div>
+        <div style="font-size:1.6rem;font-weight:700;color:var(--red)"><span id="qNum">0</span> วัน</div>
+      </div>
+      <div style="display:flex;gap:6px;flex-wrap:wrap">
+        <button class="btn red" onclick="setQ(1)">+ ขาด 1 วัน</button>
+        <button class="btn dark" onclick="setQ(-1)">✓ ชดแล้ว 1 วัน</button>
+        <button class="btn" onclick="editQ()">แก้ไขเลข</button>
+      </div>
+    </div>
+    <div style="font-size:.8rem;color:var(--muted);margin-top:8px">*ต้องถือศีลอดชดใช้ให้ครบก่อนถึงเดือนรอมฎอนปีถัดไป (บันทึกอัตโนมัติในเครื่อง)</div>
+  </div>
+  <script>
+  let qDays=parseInt(localStorage.getItem('qada_days')||'0',10);
+  function showQ(){document.getElementById('qNum').textContent=qDays;localStorage.setItem('qada_days',qDays)}
+  function setQ(n){qDays=Math.max(0,qDays+n);showQ()}
+  function editQ(){const v=prompt('ใส่จำนวนวันที่ต้องถือศีลอดชดใช้ทั้งหมด:',qDays);if(v!==null&&!isNaN(v)&&v.trim()!==''){qDays=Math.max(0,parseInt(v,10));showQ()}}
+  showQ();
+  </script>
+
 </section>
 
 <!-- หน้า 2: การอาบน้ำฮะดัษ -->
