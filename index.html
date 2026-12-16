@@ -8,73 +8,77 @@
 <title>หัยฎ์ & มุสลิมะฮ์</title>
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Noto+Serif+Thai:wght@600;700&family=Sarabun:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#fdf6f5;--carp:#f6d5d7;--carp-d:#e5a9ad;--card:#ffffff;--maroon:#682028;--maroon-d:#451218;--ink:#38161a;--muted:#7d5459;--line:#eed4d6}
+:root{--bg:#fbf1f1;--carp:#f5d5d7;--carp-l:#fceaea;--carp-d:#e2a6aa;--card:#ffffff;--maroon:#682028;--maroon-d:#421016;--ink:#3a161a;--muted:#82575c;--line:#edd1d3}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:"Sarabun",sans-serif;font-size:15px;line-height:1.55;padding-bottom:88px}
-.hero{background:linear-gradient(160deg,var(--maroon-d),var(--maroon));color:#fff;padding:16px 16px 46px;border-radius:0 0 30px 30px;position:relative;overflow:hidden}
-.hero svg.bg-art{position:absolute;inset:0;width:100%;height:100%;opacity:.16;pointer-events:none}
+body{margin:0;background:radial-gradient(circle at 15% 15%,#fce7e8 0%,transparent 45%),radial-gradient(circle at 85% 35%,#f7dcde 0%,transparent 50%),var(--bg);color:var(--ink);font-family:"Sarabun",sans-serif;font-size:15px;line-height:1.55;padding-bottom:92px;overflow-x:hidden}
+.ic{width:19px;height:19px;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
+.hero{background:radial-gradient(circle at 50% 20%,#7d2933 0%,var(--maroon) 55%,var(--maroon-d) 100%);color:#fff;padding:18px 16px 52px;border-radius:0 0 34px 34px;position:relative;overflow:hidden;box-shadow:0 8px 24px rgba(66,16,22,.18)}
+.hero svg.bg-art{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .top-row{display:flex;justify-content:space-between;align-items:center;position:relative;z-index:2}
-.bismillah{font-family:"Amiri",serif;font-size:1.35rem;text-align:center;color:#fde8e9;letter-spacing:.5px}
-.dua-top{font-size:.82rem;text-align:center;color:#f6d5d7;margin-top:2px}
-.icon-btn{width:38px;height:38px;border-radius:50%;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.12);color:#fff;display:grid;place-items:center;cursor:pointer}
+.bismillah{font-family:"Amiri",serif;font-size:1.4rem;text-align:center;color:#fde9ea;text-shadow:0 2px 8px rgba(0,0,0,.25)}
+.dua-top{font-size:.82rem;text-align:center;color:#f5d5d7;margin-top:2px}
+.icon-btn{width:38px;height:38px;border-radius:50%;border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.12);backdrop-filter:blur(4px);color:#fff;display:grid;place-items:center;cursor:pointer}
 .icon-btn:active{transform:scale(.93)}
-.wrap{max-width:540px;margin:0 auto;padding:0 14px;position:relative;z-index:3}
-.prof-float{margin-top:-32px;background:var(--card);border:1.5px solid var(--line);border-radius:22px;padding:12px 14px;display:flex;align-items:center;gap:12px;box-shadow:0 6px 18px rgba(92,29,36,.08);cursor:pointer}
-.ava-wrap{position:relative;width:54px;height:54px;flex-shrink:0}
-.ava-img{width:54px;height:54px;border-radius:50%;border:2.5px solid var(--carp-d);overflow:hidden;background:var(--carp)}
-.ava-badge{position:absolute;bottom:-2px;right:-2px;width:20px;height:20px;border-radius:50%;background:var(--maroon);color:#fff;display:grid;place-items:center;font-size:10px;border:2px solid #fff}
-.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:15px;margin-top:12px;box-shadow:0 3px 12px rgba(92,29,36,.04)}
-.card.carp{background:linear-gradient(145deg,#fae4e5,var(--carp));border-color:var(--carp-d)}
-.sec-h{display:flex;align-items:center;justify-content:space-between;font-family:"Noto Serif Thai",serif;font-size:1.05rem;font-weight:700;color:var(--maroon);margin:0 0 10px}
-.btn{font:inherit;font-weight:600;padding:8px 13px;border-radius:12px;border:1.5px solid var(--carp-d);background:#fff;color:var(--ink);cursor:pointer;font-size:.86rem;display:inline-flex;align-items:center;justify-content:center;gap:6px;transition:transform .1s}
+.wrap{max-width:520px;margin:0 auto;padding:0 14px;position:relative;z-index:3}
+.prof-float{margin-top:-36px;background:linear-gradient(135deg,#ffffff 0%,var(--carp-l) 100%);border:1.5px solid var(--carp-d);border-radius:24px;padding:12px 14px;display:flex;align-items:center;gap:12px;box-shadow:0 8px 22px rgba(92,29,36,.1);cursor:pointer;position:relative}
+.ava-wrap{position:relative;width:58px;height:58px;flex-shrink:0}
+.ava-img{width:58px;height:58px;border-radius:50%;border:2.5px solid var(--maroon);overflow:hidden;background:var(--carp);box-shadow:0 3px 10px rgba(92,29,36,.15)}
+.ava-img img{width:100%;height:100%;object-fit:cover;display:block}
+.ava-badge{position:absolute;bottom:-2px;right:-2px;width:22px;height:22px;border-radius:50%;background:var(--maroon);color:#fff;display:grid;place-items:center;border:2px solid #fff}
+.card{background:linear-gradient(180deg,#ffffff 0%,#fdf6f6 100%);border:1px solid var(--line);border-radius:24px;padding:16px;margin-top:13px;box-shadow:0 5px 18px rgba(92,29,36,.05);position:relative;overflow:hidden}
+.card.carp{background:linear-gradient(145deg,#fbe6e7 0%,var(--carp) 100%);border-color:var(--carp-d)}
+.fl-corner{position:absolute;width:64px;height:64px;opacity:.32;pointer-events:none}
+.fl-tr{top:-6px;right:-6px}.fl-bl{bottom:-6px;left:-6px;transform:rotate(180deg)}
+.sec-h{display:flex;align-items:center;justify-content:space-between;font-family:"Noto Serif Thai",serif;font-size:1.04rem;font-weight:700;color:var(--maroon);margin:0 0 10px;position:relative;z-index:1}
+.btn{font:inherit;font-weight:600;padding:8px 13px;border-radius:13px;border:1.5px solid var(--carp-d);background:#fff;color:var(--ink);cursor:pointer;font-size:.85rem;display:inline-flex;align-items:center;justify-content:center;gap:6px;transition:transform .1s}
 .btn:active{transform:scale(.96)}
-.btn.pri{background:var(--maroon);border-color:var(--maroon);color:#fff}
-.btn.soft{background:var(--carp);border-color:var(--carp-d);color:var(--maroon-d)}
-.btn.full{width:100%;padding:11px;border-radius:14px}
-.pill-tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;background:var(--carp);padding:5px;border-radius:16px;margin-top:12px}
-.p-tab{border:0;background:transparent;padding:7px 4px;border-radius:12px;font:inherit;font-weight:700;font-size:.83rem;color:var(--muted);cursor:pointer}
-.p-tab.on{background:var(--maroon);color:#fff;box-shadow:0 2px 6px rgba(92,29,36,.2)}
-.grid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center}
+.btn.pri{background:linear-gradient(135deg,var(--maroon),var(--maroon-d));border-color:var(--maroon);color:#fff;box-shadow:0 3px 10px rgba(92,29,36,.2)}
+.btn.soft{background:var(--carp-l);border-color:var(--carp-d);color:var(--maroon)}
+.btn.full{width:100%;padding:11px;border-radius:15px}
+.pill-tabs{display:grid;grid-template-columns:1fr 1fr;gap:6px;background:var(--carp-l);border:1px solid var(--line);padding:4px;border-radius:15px;margin-bottom:10px}
+.p-tab{border:0;background:transparent;padding:7px 4px;border-radius:11px;font:inherit;font-weight:700;font-size:.83rem;color:var(--muted);cursor:pointer}
+.p-tab.on{background:var(--maroon);color:#fff;box-shadow:0 2px 8px rgba(92,29,36,.22)}
+.grid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center;position:relative;z-index:1}
 .dow{font-weight:700;font-size:.76rem;color:var(--muted);padding:4px 0}
 .day{aspect-ratio:1/1;min-height:36px;border-radius:50%;border:1px solid transparent;display:flex;align-items:center;justify-content:center;cursor:pointer;font-weight:600;font-size:.88rem;position:relative}
-.day.today{border:1.5px solid var(--maroon);font-weight:700}
-.day.haid{background:var(--maroon);color:#fff}
+.day.today{border:1.5px solid var(--maroon);font-weight:700;color:var(--maroon)}
+.day.haid{background:var(--maroon);color:#fff;box-shadow:0 2px 6px rgba(92,29,36,.25)}
 .day.isti{background:var(--carp);color:var(--maroon);border:1.5px dashed var(--maroon)}
 .day.tuhr{background:#fff;border:1.5px dashed var(--carp-d)}
-.day.pred::after{content:"★";font-size:8px;color:var(--maroon);position:absolute;bottom:1px}
-.legend{display:flex;flex-wrap:wrap;gap:10px;font-size:.75rem;margin-top:10px;color:var(--muted);justify-content:center}
+.day.pred::after{content:"";width:5px;height:5px;border-radius:50%;background:var(--maroon);position:absolute;bottom:3px}
+.legend{display:flex;flex-wrap:wrap;gap:10px;font-size:.74rem;margin-top:10px;color:var(--muted);justify-content:center}
 .legend span{display:inline-flex;align-items:center;gap:4px}
-.dot{width:10px;height:10px;border-radius:50%;display:inline-block}
-.sum3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center}
-.sum-box{background:#fff;border:1px solid var(--line);border-radius:14px;padding:9px 6px}
-.sum-box small{display:block;font-size:.74rem;color:var(--muted)}
-.sum-box strong{font-size:.88rem;color:var(--maroon)}
-.pepatah-box{position:relative;padding:12px 14px;border-radius:18px;background:linear-gradient(135deg,#fff,var(--carp));border:1px solid var(--carp-d);margin-top:12px}
+.dot{width:9px;height:9px;border-radius:50%;display:inline-block}
+.sum3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center;position:relative;z-index:1}
+.sum-box{background:rgba(255,255,255,.88);border:1px solid var(--line);border-radius:15px;padding:9px 5px}
+.sum-box small{display:block;font-size:.73rem;color:var(--muted)}
+.sum-box strong{font-size:.86rem;color:var(--maroon)}
+.pepatah-box{position:relative;padding:13px 15px;border-radius:20px;background:linear-gradient(135deg,#ffffff 0%,var(--carp-l) 100%);border:1.5px solid var(--carp-d);margin-top:12px;box-shadow:0 4px 14px rgba(92,29,36,.05)}
 .pepatah-q{font-style:italic;font-weight:600;color:var(--maroon-d);font-size:.92rem}
-.arab{font-family:"Amiri",serif;font-size:1.35rem;text-align:center;background:#fff;border:1.5px solid var(--carp-d);border-radius:14px;padding:10px;margin:8px 0;color:var(--maroon)}
-.malay{font-style:italic;text-align:center;background:#fff;border:1.5px solid var(--carp-d);border-radius:14px;padding:10px;margin:8px 0;color:var(--ink);font-size:.9rem}
-.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:10px 0}
-.g4-btn{border:1px solid var(--line);background:#fff;border-radius:14px;padding:10px 4px;text-align:center;font:inherit;font-size:.76rem;font-weight:700;color:var(--ink);cursor:pointer}
-.g4-btn.on{background:var(--maroon);color:#fff;border-color:var(--maroon)}
-.chk{display:flex;gap:8px;padding:7px 0;border-bottom:1px solid var(--line);font-size:.88rem;cursor:pointer}
+.arab{font-family:"Amiri",serif;font-size:1.38rem;text-align:center;background:#fff;border:1.5px solid var(--carp-d);border-radius:15px;padding:11px;margin:8px 0;color:var(--maroon)}
+.malay{font-style:italic;text-align:center;background:#fff;border:1.5px solid var(--carp-d);border-radius:15px;padding:11px;margin:8px 0;color:var(--ink);font-size:.9rem}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin:12px 0 4px;position:relative;z-index:1}
+.g4-btn{border:1px solid var(--line);background:rgba(255,255,255,.9);border-radius:16px;padding:10px 4px;display:flex;flex-direction:column;align-items:center;gap:5px;font:inherit;font-size:.75rem;font-weight:700;color:var(--maroon);cursor:pointer}
+.g4-btn.on{background:var(--maroon);color:#fff;border-color:var(--maroon);box-shadow:0 3px 10px rgba(92,29,36,.2)}
+.chk{display:flex;gap:8px;padding:8px 0;border-bottom:1px solid var(--line);font-size:.88rem;cursor:pointer}
 .chk input{accent-color:var(--maroon);width:17px;height:17px;flex-shrink:0}
-input,select,textarea{font:inherit;padding:9px 11px;border:1.5px solid var(--carp-d);border-radius:12px;width:100%;background:#fff;color:var(--ink)}
-.row-item{display:flex;justify-content:space-between;align-items:center;padding:11px 12px;background:#fff;border:1px solid var(--line);border-radius:14px;margin-top:8px;cursor:pointer}
-.ava-pick{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:10px 0}
-.ava-opt{border:2px solid var(--line);border-radius:16px;padding:8px;text-align:center;cursor:pointer;background:#fff}
-.ava-opt.on{border-color:var(--maroon);background:var(--carp)}
+input,textarea{font:inherit;padding:9px 12px;border:1.5px solid var(--carp-d);border-radius:13px;width:100%;background:#fff;color:var(--ink)}
+.row-item{display:flex;justify-content:space-between;align-items:center;padding:11px 13px;background:#fff;border:1px solid var(--line);border-radius:15px;margin-top:8px;cursor:pointer}
+.ava-pick{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:10px 0}
+.ava-opt{border:2px solid var(--line);border-radius:16px;padding:6px;text-align:center;cursor:pointer;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:.72rem;font-weight:700;color:var(--maroon)}
+.ava-opt.on{border-color:var(--maroon);background:var(--carp-l)}
 .switch{position:relative;width:44px;height:24px;background:#d6b8bb;border-radius:99px;cursor:pointer;transition:.2s}
 .switch.on{background:var(--maroon)}
 .switch::after{content:"";position:absolute;top:3px;left:3px;width:18px;height:18px;border-radius:50%;background:#fff;transition:.2s}
 .switch.on::after{left:23px}
-.nav{position:fixed;bottom:0;left:0;right:0;z-index:30;background:#fff;border-top:1.5px solid var(--line);display:grid;grid-template-columns:1fr 1.15fr 1fr;align-items:center;padding:6px 12px calc(6px + env(safe-area-inset-bottom));box-shadow:0 -4px 16px rgba(92,29,36,.07)}
-.n-btn{border:0;background:transparent;color:var(--muted);font:inherit;font-size:.76rem;font-weight:700;display:flex;flex-direction:column;align-items:center;gap:3px;padding:6px;border-radius:16px;cursor:pointer}
+.nav{position:fixed;bottom:0;left:0;right:0;z-index:30;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-top:1.5px solid var(--line);display:grid;grid-template-columns:1fr 1.15fr 1fr;align-items:center;padding:6px 14px calc(6px + env(safe-area-inset-bottom));box-shadow:0 -4px 20px rgba(92,29,36,.08)}
+.n-btn{border:0;background:transparent;color:var(--muted);font:inherit;font-size:.76rem;font-weight:700;display:flex;flex-direction:column;align-items:center;gap:4px;padding:6px;border-radius:16px;cursor:pointer}
 .n-btn.on{color:var(--maroon)}
-.n-home{background:var(--carp);color:var(--maroon);padding:9px 12px;border-radius:20px;box-shadow:0 3px 10px rgba(92,29,36,.12)}
-.n-home.on{background:var(--maroon);color:#fff}
+.n-home{background:var(--carp-l);color:var(--maroon);padding:9px 12px;border-radius:22px;border:1px solid var(--carp-d)}
+.n-home.on{background:linear-gradient(135deg,var(--maroon),var(--maroon-d));color:#fff;border-color:var(--maroon);box-shadow:0 4px 12px rgba(92,29,36,.25)}
 .view{display:none}.view.on{display:block;animation:fade .18s}
 @keyframes fade{from{opacity:.4;transform:translateY(4px)}to{opacity:1;transform:none}}
-.modal{position:fixed;inset:0;background:rgba(45,10,15,.55);z-index:50;display:none;align-items:center;justify-content:center;padding:16px}
+.modal{position:fixed;inset:0;background:rgba(45,10,15,.55);backdrop-filter:blur(2px);z-index:50;display:none;align-items:center;justify-content:center;padding:16px}
 .modal.on{display:flex}
 .m-box{background:var(--bg);border:1.5px solid var(--carp-d);border-radius:24px;padding:18px;width:100%;max-width:400px;max-height:88vh;overflow-y:auto}
 </style>
@@ -82,43 +86,60 @@ input,select,textarea{font:inherit;padding:9px 11px;border:1.5px solid var(--car
 <body>
 
 <header class="hero">
-  <svg class="bg-art" viewBox="0 0 400 160" preserveAspectRatio="none">
-    <circle cx="52" cy="36" r="18" fill="#fff"/><circle cx="60" cy="32" r="15" fill="#451218"/>
-    <circle cx="340" cy="28" r="2" fill="#fff"/><circle cx="315" cy="48" r="1.5" fill="#fff"/><circle cx="95" cy="22" r="1.5" fill="#fff"/>
-    <path d="M0 160V135h35v-15l12-12 12 12v15h25v-22c0-14 24-14 24 0v22h25v-15l12-12 12 12v15h243v25z" fill="#fff"/>
+  <svg class="bg-art" viewBox="0 0 400 175" preserveAspectRatio="none">
+    <!-- พระจันทร์เสี้ยวและดวงดาว -->
+    <path d="M58 22a16 16 0 1 0 12 27 13 13 0 1 1-12-27z" fill="#fde8e9" opacity=".45"/>
+    <circle cx="88" cy="24" r="1.6" fill="#fff" opacity=".6"/><circle cx="315" cy="26" r="1.8" fill="#fff" opacity=".6"/><circle cx="342" cy="48" r="1.3" fill="#fff" opacity=".5"/>
+    <!-- โคมไฟแขวนซ้าย-ขวา -->
+    <g stroke="#fde8e9" stroke-width="1.2" fill="#f5d5d7" opacity=".32">
+      <line x1="28" y1="0" x2="28" y2="28"/><path d="M22 28h12l3 10-9 10-9-10z"/>
+      <line x1="372" y1="0" x2="372" y2="34"/><path d="M366 34h12l3 10-9 10-9-10z"/>
+    </g>
+    <!-- เงามัสยิด -->
+    <path d="M0 175v-24h28v-14l11-11 11 11v14h24v-20c0-15 26-15 26 0v20h26v-12l9-9 9 9v12h112v-12l9-9 9 9v12h26v-20c0-15 26-15 26 0v20h24v-14l11-11 11 11v14h28v24z" fill="#2d080c" opacity=".35"/>
   </svg>
   <div class="top-row">
-    <button class="icon-btn" onclick="openView('vProf')" title="โปรไฟล์">☽</button>
+    <button class="icon-btn" onclick="openView('vProf')" title="โปรไฟล์">
+      <svg class="ic" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+    </button>
     <div>
       <div class="bismillah">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
       <div class="dua-top" id="tBless">ขอให้อัลลอฮ์ทรงประทานความสะดวกในทุกเรื่องนะคะ ♡</div>
     </div>
-    <button class="icon-btn" onclick="openView('vSet')" title="ตั้งค่าบัญชี">⚙</button>
+    <button class="icon-btn" onclick="openView('vSet')" title="ตั้งค่าบัญชี">
+      <svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.85 1 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+    </button>
   </div>
 </header>
 
 <main class="wrap">
+  <!-- การ์ดโปรไฟล์ลอยด้านบน -->
   <div class="prof-float" onclick="openView('vProf')">
     <div class="ava-wrap">
       <div class="ava-img" id="topAva"></div>
-      <div class="ava-badge">✎</div>
+      <div class="ava-badge">
+        <svg style="width:12px;height:12px;stroke:#fff;fill:none;stroke-width:2" viewBox="0 0 24 24"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+      </div>
     </div>
     <div style="flex:1;min-width:0">
-      <div style="font-weight:700;font-size:1rem;color:var(--maroon)" id="topGreet">สวัสดีค่ะ, Fah ♡</div>
+      <div style="font-weight:700;font-size:1.02rem;color:var(--maroon)" id="topGreet">สวัสดีค่ะ, Fah ♡</div>
       <div style="font-size:.8rem;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis" id="topBio">ขอให้อัลลอฮ์พอพระทัยในตัวฉันค่ะ ♡</div>
     </div>
-    <span style="background:var(--carp);color:var(--maroon);font-size:.72rem;font-weight:700;padding:4px 9px;border-radius:99px" id="accBadge">บัญชี</span>
+    <span style="background:var(--carp);color:var(--maroon);font-size:.73rem;font-weight:700;padding:5px 10px;border-radius:99px;border:1px solid var(--carp-d)" id="accBadge">บัญชี</span>
   </div>
 
   <!-- VIEW 1: หน้าหลัก / ปฏิทิน (ปุ่มกลาง) -->
   <section class="view on" id="vHome">
     <!-- Pepatah ประจำวัน -->
     <div class="pepatah-box">
-      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:4px">
-        <span style="font-size:.76rem;font-weight:700;color:var(--maroon)">☽ PEPATAH & ข้อคิดประจำวัน</span>
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:5px">
+        <span style="font-size:.76rem;font-weight:700;color:var(--maroon);display:inline-flex;align-items:center;gap:5px">
+          <svg style="width:14px;height:14px;stroke:var(--maroon);fill:none;stroke-width:2" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          PEPATAH & ข้อคิดประจำวัน
+        </span>
         <div style="display:flex;gap:5px">
-          <button class="btn" style="padding:2px 8px;font-size:.74rem" onclick="nextPep()">↻ สุ่ม</button>
-          <button class="btn pri" style="padding:2px 8px;font-size:.74rem" onclick="openPepModal()">+ เพิ่ม</button>
+          <button class="btn" style="padding:3px 9px;font-size:.74rem" onclick="nextPep()">สุ่มใหม่</button>
+          <button class="btn pri" style="padding:3px 9px;font-size:.74rem" onclick="openPepModal()">+ เพิ่ม</button>
         </div>
       </div>
       <div class="pepatah-q" id="pepText"></div>
@@ -127,12 +148,13 @@ input,select,textarea{font:inherit;padding:9px 11px;border:1.5px solid var(--car
 
     <!-- ปฏิทิน -->
     <div class="card">
+      <svg class="fl-corner fl-tr" viewBox="0 0 64 64"><path d="M64 0C42 6 24 24 18 46M48 6c-8 10-12 20-12 32M58 22c-10 4-20 10-28 20" stroke="#682028" stroke-width="1.5" fill="none"/><circle cx="36" cy="20" r="5" fill="#e2a6aa"/><circle cx="22" cy="36" r="4" fill="#e2a6aa"/></svg>
       <div class="sec-h">
-        <button class="btn" style="padding:4px 10px" onclick="moveM(-1)">◀</button>
+        <button class="btn" style="padding:4px 10px" onclick="moveM(-1)">‹</button>
         <span id="mTitle"></span>
-        <button class="btn" style="padding:4px 10px" onclick="moveM(1)">▶</button>
+        <button class="btn" style="padding:4px 10px" onclick="moveM(1)">›</button>
       </div>
-      <div class="pill-tabs" style="margin:0 0 10px;grid-template-columns:1fr 1fr">
+      <div class="pill-tabs">
         <button class="p-tab on" id="mStart" onclick="setMode('start')">● แตะวันเริ่ม</button>
         <button class="p-tab" id="mEnd" onclick="setMode('end')">■ แตะวันหยุด</button>
       </div>
@@ -141,22 +163,26 @@ input,select,textarea{font:inherit;padding:9px 11px;border:1.5px solid var(--car
         <span><i class="dot" style="background:var(--maroon)"></i> ช่วงมีเลือด</span>
         <span><i class="dot" style="background:var(--carp);border:1px dashed var(--maroon)"></i> เกิน 15 วัน</span>
         <span><i class="dot" style="background:#fff;border:1px dashed var(--carp-d)"></i> ช่วงสะอาด</span>
-        <span><b style="color:var(--maroon)">★</b> คาดการณ์รอบหน้า</span>
+        <span><i class="dot" style="background:var(--maroon);width:6px;height:6px"></i> คาดการณ์รอบหน้า</span>
       </div>
     </div>
 
-    <!-- สรุปข้อมูลรอบล่าสุด & คำนวณ -->
+    <!-- สรุปข้อมูลรอบล่าสุด -->
     <div class="card carp">
-      <div class="sec-h"><span id="tSum">สรุปข้อมูลรอบล่าสุด</span><button class="btn" style="padding:3px 9px;font-size:.76rem" onclick="saveRec()">💾 บันทึก</button></div>
+      <svg class="fl-corner fl-bl" viewBox="0 0 64 64"><path d="M64 0C42 6 24 24 18 46M48 6c-8 10-12 20-12 32" stroke="#682028" stroke-width="1.5" fill="none"/><circle cx="36" cy="20" r="5" fill="#682028"/></svg>
+      <div class="sec-h">
+        <span id="tSum">สรุปข้อมูลรอบล่าสุด</span>
+        <button class="btn pri" style="padding:4px 11px;font-size:.76rem" onclick="saveRec()">บันทึกข้อมูล</button>
+      </div>
       <div class="sum3">
         <div class="sum-box"><small id="tStartL">เริ่มมีเลือด</small><strong id="sumS">-</strong></div>
         <div class="sum-box"><small id="tEndL">เลือดหยุด</small><strong id="sumE">-</strong></div>
         <div class="sum-box"><small id="tNextL">รอบถัดไปประมาณ</small><strong id="sumN">-</strong></div>
       </div>
-      <div id="calcNote" style="font-size:.84rem;margin-top:9px;color:var(--maroon-d)"></div>
-      <div style="display:flex;gap:6px;margin-top:8px;align-items:center">
+      <div id="calcNote" style="font-size:.84rem;margin-top:9px;color:var(--maroon-d);position:relative;z-index:1"></div>
+      <div style="display:flex;gap:6px;margin-top:8px;align-items:center;position:relative;z-index:1">
         <span style="font-size:.8rem">รอบปกติ (วัน):</span>
-        <input type="number" id="cIn" value="28" min="15" max="60" style="width:70px;padding:5px 8px" onchange="updCyc()">
+        <input type="number" id="cIn" value="28" min="15" max="60" style="width:68px;padding:5px 8px" onchange="updCyc()">
         <button class="btn" style="padding:5px 10px;font-size:.78rem;margin-left:auto" onclick="clrSel()">ล้างที่เลือก</button>
       </div>
     </div>
@@ -171,14 +197,32 @@ input,select,textarea{font:inherit;padding:9px 11px;border:1.5px solid var(--car
   <!-- VIEW 2: วิธีการอาบน้ำฮะดัสใหญ่ (ปุ่มซ้าย) -->
   <section class="view" id="vGhusl">
     <div class="card carp" style="text-align:center">
-      <div style="font-size:2.2rem">🚿</div>
-      <div class="sec-h" style="justify-content:center;margin-bottom:4px" id="tGhuslH">วิธีการอาบน้ำฮะดัสใหญ่ (ญาล้อ)</div>
-      <div style="font-size:.84rem;color:var(--muted)">ตามทัศนะมัซฮับชาฟีอีย์</div>
+      <svg class="fl-corner fl-tr" viewBox="0 0 64 64"><path d="M64 0C42 6 24 24 18 46" stroke="#682028" stroke-width="1.5" fill="none"/><circle cx="36" cy="20" r="5" fill="#682028"/></svg>
+      <!-- ภาพประกอบฝักบัวลายเส้นมินิมอล -->
+      <div style="width:76px;height:76px;border-radius:50%;background:rgba(255,255,255,.75);margin:0 auto 8px;display:grid;place-items:center;border:1.5px solid var(--carp-d)">
+        <svg style="width:42px;height:42px;stroke:var(--maroon);fill:none;stroke-width:1.8;stroke-linecap:round" viewBox="0 0 24 24">
+          <path d="M4 4h5a6 6 0 0 1 6 6v1"/><path d="M11 11h8l-1.5-3h-5z"/><line x1="12" y1="15" x2="11" y2="18"/><line x1="15" y1="15" x2="15" y2="19"/><line x1="18" y1="15" x2="19" y2="18"/>
+        </svg>
+      </div>
+      <div class="sec-h" style="justify-content:center;margin-bottom:2px">วิธีการอาบน้ำฮะดัสใหญ่ (ญาล้อ)</div>
+      <div style="font-size:.83rem;color:var(--muted)">ตามทัศนะมัซฮับชาฟีอีย์</div>
       <div class="grid4">
-        <button class="g4-btn on" onclick="gTab(0,this)">📖<br>ดุอาอ์</button>
-        <button class="g4-btn" onclick="gTab(1,this)">🚫<br>ข้อห้าม</button>
-        <button class="g4-btn" onclick="gTab(2,this)">⚠️<br>มักโรห์</button>
-        <button class="g4-btn" onclick="gTab(3,this)">⭐<br>วายิบ/สุนนะห์</button>
+        <button class="g4-btn on" onclick="gTab(0,this)">
+          <svg class="ic" viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+          <span>ดุอาอ์</span>
+        </button>
+        <button class="g4-btn" onclick="gTab(1,this)">
+          <svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="4.93" y1="4.93" x2="19.07" y2="19.07"/></svg>
+          <span>ข้อห้าม</span>
+        </button>
+        <button class="g4-btn" onclick="gTab(2,this)">
+          <svg class="ic" viewBox="0 0 24 24"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+          <span>มักโรห์</span>
+        </button>
+        <button class="g4-btn" onclick="gTab(3,this)">
+          <svg class="ic" viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          <span>วายิบ/สุนนะห์</span>
+        </button>
       </div>
     </div>
 
@@ -195,32 +239,30 @@ input,select,textarea{font:inherit;padding:9px 11px;border:1.5px solid var(--car
       “และพวกเจ้าจงถือศีลอดเถิด เพื่อมุ่งหวังต่ออัลลอฮ์” (อัล-บะเกาะเราะฮ์ : 183)
     </div>
 
-    <!-- จดวันถือศีลอดชดใช้ -->
     <div class="card">
-      <div class="sec-h"><span>☽ จดชดถือศีลอด (กอฎออ์)</span><span style="font-size:1.3rem;color:var(--maroon)" id="qNum">0 วัน</span></div>
+      <div class="sec-h"><span>จดชดถือศีลอด (กอฎออ์)</span><span style="font-size:1.35rem;color:var(--maroon)" id="qNum">0 วัน</span></div>
       <div style="display:flex;gap:6px;flex-wrap:wrap">
         <button class="btn pri" onclick="setQ(1)">+ ขาด 1 วัน</button>
-        <button class="btn soft" onclick="setQ(-1)">✓ ชดแล้ว 1 วัน</button>
+        <button class="btn soft" onclick="setQ(-1)">ชดแล้ว 1 วัน</button>
         <button class="btn" onclick="editQ()">แก้ไขเลข</button>
       </div>
       <div style="font-size:.78rem;color:var(--muted);margin-top:6px">*บันทึกผูกกับบัญชีของคุณโดยอัตโนมัติ</div>
     </div>
 
-    <!-- ตั้งเจตนา ภาษาอาหรับ และ ภาษามลายู -->
     <div class="card">
       <div class="sec-h"><span>รูปแบบการตั้งเจตนา (เนียตชดใช้)</span></div>
       <div style="font-size:.8rem;font-weight:700;color:var(--muted)">ภาษาอาหรับ</div>
       <div class="arab">نَوَيْتُ صَوْمَ غَدٍ عَنْ قَضَاءِ فَرْضِ رَمَضَانَ لِلَّهِ تَعَالَى</div>
-      <div style="display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:var(--muted);margin-bottom:10px">
+      <div style="display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:var(--muted);margin-bottom:10px;gap:8px">
         <span>นะวัยตุ เซามะ ฆอดิน อัน กอฎออิล ฟัรฎิ รอมะฎอนะ ลิลลาฮิ ตะอาลา</span>
-        <button class="btn" style="padding:3px 8px;font-size:.75rem" onclick="copyTxt('نَوَيْتُ صَوْمَ غَدٍ عَنْ قَضَاءِ فَرْضِ رَمَضَانَ لِلَّهِ تَعَالَى')">คัดลอก</button>
+        <button class="btn" style="padding:3px 9px;font-size:.75rem;flex-shrink:0" onclick="copyTxt('نَوَيْتُ صَوْمَ غَدٍ عَنْ قَضَاءِ فَرْضِ رَمَضَانَ لِلَّهِ تَعَالَى')">คัดลอก</button>
       </div>
 
       <div style="font-size:.8rem;font-weight:700;color:var(--muted)">ภาษามลายู (Bahasa Melayu)</div>
       <div class="malay">"Sahaja aku berpuasa esok hari kerana menggantikan fardhu Ramadhan kerana Allah Ta'ala"</div>
-      <div style="display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:var(--muted)">
+      <div style="display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:var(--muted);gap:8px">
         <span>ข้าพเจ้าตั้งใจถือศีลอดในวันพรุ่งนี้ เพื่อชดใช้ฟัรฎูรอมฎอน เพื่ออัลลอฮ์ตะอาลา</span>
-        <button class="btn" style="padding:3px 8px;font-size:.75rem" onclick="copyTxt('Sahaja aku berpuasa esok hari kerana menggantikan fardhu Ramadhan kerana Allah Ta\'ala')">คัดลอก</button>
+        <button class="btn" style="padding:3px 9px;font-size:.75rem;flex-shrink:0" onclick="copyTxt('Sahaja aku berpuasa esok hari kerana menggantikan fardhu Ramadhan kerana Allah Ta\'ala')">คัดลอก</button>
       </div>
     </div>
   </section>
@@ -228,26 +270,36 @@ input,select,textarea{font:inherit;padding:9px 11px;border:1.5px solid var(--car
   <!-- VIEW 4: หน้าโปรไฟล์ & แก้ไขโปรไฟล์ -->
   <section class="view" id="vProf">
     <div class="card carp" style="text-align:center">
-      <div class="ava-img" id="profAva" style="width:78px;height:78px;margin:0 auto"></div>
-      <h3 style="margin:8px 0 2px;color:var(--maroon)" id="profName">Fah ♡</h3>
-      <div style="font-size:.8rem;color:var(--muted)" id="profEmail">ยังไม่เข้าสู่ระบบ</div>
+      <svg class="floral-corner tr" viewBox="0 0 70 70"><use href="#floralSvg"/></svg>
+      <div style="position:relative;width:82px;height:82px;margin:0 auto;cursor:pointer" onclick="document.getElementById('avaFile').click()">
+        <div class="ava-img" id="profAva" style="width:82px;height:82px"></div>
+        <div class="ava-badge" style="width:26px;height:26px">
+          <svg style="width:13px;height:13px;stroke:#fff;stroke-width:2;fill:none" viewBox="0 0 24 24"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+        </div>
+      </div>
+      <input type="file" id="avaFile" accept="image/*" style="display:none" onchange="uploadAva(event)">
+      <div style="margin-top:8px">
+        <button class="btn" style="padding:4px 11px;font-size:.76rem" onclick="document.getElementById('avaFile').click()">เลือกรูปโปรไฟล์จากเครื่อง</button>
+      </div>
+      <h3 style="margin:8px 0 2px;color:var(--maroon)" id="profName">ผู้ใช้งาน</h3>
+      <div style="font-size:.79rem;color:var(--muted)" id="profEmail">ยังไม่เข้าสู่ระบบ</div>
       <div style="background:#fff;border-radius:99px;padding:6px 14px;display:inline-block;font-size:.82rem;margin-top:8px;border:1px solid var(--carp-d)" id="profBioShow"></div>
     </div>
 
     <div class="card">
-      <div class="sec-h"><span>แก้ไขโปรไฟล์ & อวตาร</span></div>
+      <div class="sec-h"><span>แก้ไขโปรไฟล์</span></div>
       <label style="font-size:.82rem;font-weight:700">ชื่อเล่น</label>
-      <input type="text" id="inName" maxlength="20" placeholder="เช่น Fah ♡">
+      <input type="text" id="inName" maxlength="20" placeholder="ตั้งชื่อเล่นของคุณ">
       <label style="font-size:.82rem;font-weight:700;display:block;margin-top:8px">คำคม / ดุอาอ์ประจำตัว</label>
-      <input type="text" id="inBio" maxlength="60" placeholder="ขอให้อัลลอฮ์พอพระทัยในตัวฉันค่ะ ♡">
-      <div style="font-size:.82rem;font-weight:700;margin-top:10px">เลือกรูปแบบการแสดงผล (อวตาร)</div>
+      <input type="text" id="inBio" maxlength="60" placeholder="ขอให้อัลลอฮ์ทรงประทานความง่ายดาย">
+      <div style="font-size:.82rem;font-weight:700;margin-top:10px">หรือเลือกภาพอวตารมุสลิมะฮ์</div>
       <div class="ava-pick" id="avaPick"></div>
-      <button class="btn pri full" style="margin-top:8px" onclick="saveProf()">💾 บันทึกการเปลี่ยนแปลง</button>
+      <button class="btn pri full" style="margin-top:8px" onclick="saveProf()">บันทึกการเปลี่ยนแปลง</button>
     </div>
 
     <div class="card">
       <div class="sec-h"><span>ตั้งค่าภาษา / Language</span></div>
-      <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:6px" id="langBtns">
+      <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:6px">
         <button class="btn" onclick="setLang('th')">ไทย</button>
         <button class="btn" onclick="setLang('ar')">العربية</button>
         <button class="btn" onclick="setLang('ms')">Malay</button>
@@ -256,55 +308,72 @@ input,select,textarea{font:inherit;padding:9px 11px;border:1.5px solid var(--car
     </div>
 
     <div style="margin-top:12px">
-      <button class="btn pri full" id="authActionBtn" onclick="handleAuthBtn()">ออกจากระบบ</button>
+      <button class="btn pri full" id="authActionBtn" onclick="handleAuthBtn()">เข้าสู่ระบบ / สมัครบัญชี</button>
     </div>
   </section>
 
   <!-- VIEW 5: การตั้งค่าบัญชี -->
   <section class="view" id="vSet">
     <div class="card">
-      <div class="sec-h"><span>การจัดการบัญชี</span><button class="btn" style="padding:3px 9px;font-size:.76rem" onclick="openView('vHome')">✕ ปิด</button></div>
+      <div class="sec-h"><span>การจัดการบัญชี</span><button class="btn" style="padding:3px 9px;font-size:.76rem" onclick="openView('vHome')">ปิด</button></div>
       <div class="row-item" onclick="openView('vProf')">
-        <div><strong>👤 ข้อมูลโปรไฟล์</strong><div style="font-size:.78rem;color:var(--muted)">แก้ไขชื่อเล่นและรูปโปรไฟล์</div></div><span>›</span>
+        <div style="display:flex;align-items:center;gap:10px">
+          <svg class="svg-i" style="color:var(--maroon)" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          <div><strong>ข้อมูลโปรไฟล์</strong><div style="font-size:.78rem;color:var(--muted)">แก้ไขชื่อเล่นและรูปโปรไฟล์</div></div>
+        </div>
+        <svg class="svg-i" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
       </div>
       <div class="row-item" onclick="toggleNoti()">
-        <div><strong>🔔 การตั้งค่าการแจ้งเตือน</strong><div style="font-size:.78rem;color:var(--muted)">แจ้งเตือนวันบันทึกรอบเดือน</div></div>
+        <div style="display:flex;align-items:center;gap:10px">
+          <svg class="svg-i" style="color:var(--maroon)" viewBox="0 0 24 24"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+          <div><strong>การตั้งค่าการแจ้งเตือน</strong><div style="font-size:.78rem;color:var(--muted)">แจ้งเตือนวันบันทึกรอบเดือน</div></div>
+        </div>
         <div class="switch on" id="notiSw"></div>
       </div>
       <div class="row-item" onclick="openView('vProf')">
-        <div><strong>🌐 การตั้งค่าภาษา</strong><div style="font-size:.78rem;color:var(--muted)" id="curLangLbl">ไทย</div></div><span>›</span>
+        <div style="display:flex;align-items:center;gap:10px">
+          <svg class="svg-i" style="color:var(--maroon)" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <div><strong>การตั้งค่าภาษา</strong><div style="font-size:.78rem;color:var(--muted)" id="curLangLbl">ไทย</div></div>
+        </div>
+        <svg class="svg-i" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
       </div>
       <div class="row-item" onclick="openBackupModal()">
-        <div><strong>🔒 ข้อมูลและความเป็นส่วนตัว</strong><div style="font-size:.78rem;color:var(--muted)">สำรอง / กู้คืนรหัสบัญชีข้ามเครื่อง</div></div><span>›</span>
+        <div style="display:flex;align-items:center;gap:10px">
+          <svg class="svg-i" style="color:var(--maroon)" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          <div><strong>ข้อมูลและความเป็นส่วนตัว</strong><div style="font-size:.78rem;color:var(--muted)">สำรอง / กู้คืนรหัสบัญชีข้ามเครื่อง</div></div>
+        </div>
+        <svg class="svg-i" viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg>
       </div>
     </div>
   </section>
 </main>
 
-<!-- แถบเมนูด้านล่าง: ซ้าย = อาบน้ำฮะดัส | กลาง = หน้าหลัก (ปฏิทิน) | ขวา = ถือศีลอด -->
+<!-- แถบเมนูด้านล่าง: ซ้าย = อาบน้ำฮะดัส | กลาง = หน้าหลัก | ขวา = ถือศีลอด -->
 <nav class="nav">
   <button class="n-btn" id="nbGhusl" onclick="openView('vGhusl')">
-    <span style="font-size:1.25rem">💧</span><span id="nlGhusl">อาบน้ำฮะดัส</span>
+    <svg class="svg-i" viewBox="0 0 24 24"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+    <span id="nlGhusl">อาบน้ำฮะดัส</span>
   </button>
   <button class="n-btn n-home on" id="nbHome" onclick="openView('vHome')">
-    <span style="font-size:1.25rem">⌂</span><span id="nlHome">หน้าหลัก</span>
+    <svg class="svg-i" viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+    <span id="nlHome">หน้าหลัก</span>
   </button>
   <button class="n-btn" id="nbFast" onclick="openView('vFast')">
-    <span style="font-size:1.25rem">☽</span><span id="nlFast">ถือศีลอด</span>
+    <svg class="svg-i" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+    <span id="nlFast">ถือศีลอด</span>
   </button>
 </nav>
 
 <div class="modal" id="authModal">
   <div class="m-box">
     <div style="text-align:center;margin-bottom:10px">
-      <div style="font-size:1.8rem;color:var(--maroon)">☽</div>
       <h3 style="margin:2px 0;color:var(--maroon)">เข้าสู่ระบบ / บัญชีของฉัน</h3>
       <div style="font-size:.8rem;color:var(--muted)">ล็อกอินเพื่อบันทึกข้อมูล เวลากดออกข้อมูลไม่หาย</div>
     </div>
     <div id="savedAccList" style="margin-bottom:10px"></div>
-    <input type="text" id="authEmail" placeholder="อีเมล หรือ ชื่อผู้ใช้ (เช่น fah@mail.com)" style="margin-bottom:8px">
+    <input type="text" id="authEmail" placeholder="อีเมล หรือ ชื่อผู้ใช้" style="margin-bottom:8px">
     <input type="password" id="authPass" placeholder="รหัสผ่าน (4 ตัวขึ้นไป)" style="margin-bottom:8px">
-    <input type="text" id="authNick" placeholder="ชื่อเล่น (กรณีสมัครใหม่ เช่น Fah ♡)" style="margin-bottom:10px">
+    <input type="text" id="authNick" placeholder="ชื่อเล่นที่ต้องการแสดง (กรณีสมัครใหม่)" style="margin-bottom:10px">
     <button class="btn pri full" onclick="doLogin()">เข้าสู่ระบบ / สมัครใช้งาน</button>
     <button class="btn full" style="margin-top:6px" onclick="closeModal('authModal')">ใช้งานแบบไม่ล็อกอินไปก่อน</button>
   </div>
@@ -312,7 +381,7 @@ input,select,textarea{font:inherit;padding:9px 11px;border:1.5px solid var(--car
 
 <div class="modal" id="pepModal">
   <div class="m-box">
-    <div class="sec-h"><span>+ เพิ่ม Pepatah ประจำวัน</span><button class="btn" style="padding:2px 8px" onclick="closeModal('pepModal')">✕</button></div>
+    <div class="sec-h"><span>เพิ่ม Pepatah ประจำวัน</span><button class="btn" style="padding:2px 8px" onclick="closeModal('pepModal')">ปิด</button></div>
     <textarea id="newPepQ" rows="2" placeholder="พิมพ์ข้อคิด / Pepatah (เช่น Sabar itu indah)" style="margin-bottom:8px"></textarea>
     <input type="text" id="newPepS" placeholder="ความหมาย / เตือนใจตัวเอง" style="margin-bottom:10px">
     <button class="btn pri full" onclick="addPep()">บันทึก Pepatah</button>
@@ -321,21 +390,21 @@ input,select,textarea{font:inherit;padding:9px 11px;border:1.5px solid var(--car
 
 <div class="modal" id="bakModal">
   <div class="m-box">
-    <div class="sec-h"><span>สำรอง / กู้คืนข้อมูลบัญชี</span><button class="btn" style="padding:2px 8px" onclick="closeModal('bakModal')">✕</button></div>
+    <div class="sec-h"><span>สำรอง / กู้คืนข้อมูลบัญชี</span><button class="btn" style="padding:2px 8px" onclick="closeModal('bakModal')">ปิด</button></div>
     <p style="font-size:.82rem;color:var(--muted);margin-top:0">คัดลอกรหัสด้านล่างไปเก็บไว้ในโน้ต เพื่อกู้คืนข้อมูลทั้งหมดเมื่อเปลี่ยนโทรศัพท์</p>
     <textarea id="bakCode" rows="4" style="font-size:.75rem;margin-bottom:8px"></textarea>
     <div style="display:flex;gap:6px">
       <button class="btn pri" style="flex:1" onclick="copyTxt(document.getElementById('bakCode').value)">คัดลอกรหัส</button>
-      <button class="btn soft" style="flex:1" onclick="restoreBak()">กู้คืนจากรหัสที่วาง</button>
+      <button class="btn soft" style="flex:1" onclick="restoreBak()">กู้คืนจากรหัส</button>
     </div>
   </div>
 </div>
 
 <script>
 const AVAS=[
-`<svg viewBox="0 0 100 100"><rect width="100" height="100" fill="#f3d6d8"/><path d="M22 95c2-26 14-42 28-42s26 16 28 42z" fill="#9e6b74"/><circle cx="50" cy="44" r="19" fill="#f5d5c8"/><path d="M28 46c0-16 10-26 22-26s22 10 22 26c-4-8-12-12-22-12s-18 4-22 12z" fill="#825059"/><circle cx="43" cy="45" r="2" fill="#3b181c"/><circle cx="57" cy="45" r="2" fill="#3b181c"/><path d="M46 53q4 3 8 0" stroke="#b5656c" stroke-width="2" fill="none"/></svg>`,
-`<svg viewBox="0 0 100 100"><rect width="100" height="100" fill="#fae6e7"/><path d="M20 95c3-28 15-44 30-44s27 16 30 44z" fill="#c47d86"/><circle cx="50" cy="44" r="19" fill="#f7dcd0"/><path d="M27 47c0-17 10-27 23-27s23 10 23 27c-5-9-13-13-23-13s-18 4-23 13z" fill="#a85d67"/><circle cx="43" cy="45" r="2" fill="#3b181c"/><circle cx="57" cy="45" r="2" fill="#3b181c"/><path d="M46 53q4 3 8 0" stroke="#b5656c" stroke-width="2" fill="none"/></svg>`,
-`<svg viewBox="0 0 100 100"><rect width="100" height="100" fill="#eed0d3"/><path d="M20 95c3-28 15-44 30-44s27 16 30 44z" fill="#682028"/><circle cx="50" cy="44" r="19" fill="#f5d5c8"/><path d="M27 47c0-17 10-27 23-27s23 10 23 27c-5-9-13-13-23-13s-18 4-23 13z" fill="#4f151c"/><circle cx="67" cy="58" r="6" fill="#e58c94"/><circle cx="43" cy="45" r="2" fill="#3b181c"/><circle cx="57" cy="45" r="2" fill="#3b181c"/><path d="M46 53q4 3 8 0" stroke="#b5656c" stroke-width="2" fill="none"/></svg>`
+`<svg viewBox="0 0 100 100"><rect width="100" height="100" fill="#f5d5d8"/><path d="M18 96c3-28 16-45 32-45s29 17 32 45z" fill="#9c6872"/><circle cx="50" cy="43" r="18" fill="#f4d4c6"/><path d="M27 46c0-17 10-27 23-27s23 10 23 27c-5-9-13-13-23-13s-18 4-23 13z" fill="#7d4a54"/></svg>`,
+`<svg viewBox="0 0 100 100"><rect width="100" height="100" fill="#fbe8e9"/><path d="M18 96c3-28 16-45 32-45s29 17 32 45z" fill="#c27a84"/><circle cx="50" cy="43" r="18" fill="#f7dcd0"/><path d="M27 46c0-17 10-27 23-27s23 10 23 27c-5-9-13-13-23-13s-18 4-23 13z" fill="#a45863"/></svg>`,
+`<svg viewBox="0 0 100 100"><rect width="100" height="100" fill="#efd0d3"/><path d="M18 96c3-28 16-45 32-45s29 17 32 45z" fill="#661d26"/><circle cx="50" cy="43" r="18" fill="#f4d4c6"/><path d="M27 46c0-17 10-27 23-27s23 10 23 27c-5-9-13-13-23-13s-18 4-23 13z" fill="#4a1219"/><circle cx="67" cy="58" r="6" fill="#e28890"/></svg>`
 ];
 const DEF_PEP=[
 {q:"“Malu bertanya sesat jalan, malu beramal binasa diri.”",s:"อายที่จะถามย่อมหลงทาง อายที่จะทำความดีย่อมขาดทุน"},
@@ -344,32 +413,34 @@ const DEF_PEP=[
 {q:"“Sesungguhnya bersama kesulitan itu ada kemudahan.” (อัล-อินชิเราะห์ : 6)",s:"แท้จริงพร้อมกับความยากลำบากนั้น มีความง่ายดายเสมอ"}
 ];
 const I18N={
-th:{hi:"สวัสดีค่ะ, ",bless:"ขอให้อัลลอฮ์ทรงประทานความสะดวกในทุกเรื่องนะคะ ♡",ghusl:"อาบน้ำฮะดัส",home:"หน้าหลัก",fast:"ถือศีลอด",sum:"สรุปข้อมูลรอบล่าสุด",sl:"เริ่มมีเลือด",el:"เลือดหยุด",nl:"รอบถัดไปประมาณ",hist:"ประวัติรอบเดือนในบัญชี",ln:"ไทย"},
-ar:{hi:"أهلاً بكِ، ",bless:"يسّر الله لكِ جميع أموركِ ♡",ghusl:"الغسل",home:"الرئيسية",fast:"الصيام",sum:"ملخص آخر دورة",sl:"بداية الدم",el:"نهاية الدم",nl:"الدورة القادمة",hist:"سجل الدورات",ln:"العربية"},
-ms:{hi:"Selamat datang, ",bless:"Semoga Allah permudahkan segala urusanmu ♡",ghusl:"Mandi Wajib",home:"Utama",fast:"Puasa Qada",sum:"Ringkasan Kitaran Terkini",sl:"Mula Haid",el:"Suci / Berhenti",nl:"Anggaran Seterusnya",hist:"Rekod Kitaran",ln:"Melayu"},
-en:{hi:"Welcome, ",bless:"May Allah make all your affairs easy ♡",ghusl:"Ghusl Guide",home:"Home",fast:"Qada Fast",sum:"Latest Cycle Summary",sl:"Period Start",el:"Period End",nl:"Next Estimated",hist:"Cycle History",ln:"English"}
+th:{hi:"สวัสดีค่ะ, ",defName:"ผู้ใช้งาน",bless:"ขอให้อัลลอฮ์ทรงประทานความสะดวกในทุกเรื่องนะคะ",ghusl:"อาบน้ำฮะดัส",home:"หน้าหลัก",fast:"ถือศีลอด",sum:"สรุปข้อมูลรอบล่าสุด",sl:"เริ่มมีเลือด",el:"เลือดหยุด",nl:"รอบถัดไปประมาณ",hist:"ประวัติรอบเดือนในบัญชี",ln:"ไทย"},
+ar:{hi:"أهلاً بكِ، ",defName:"مستخدمة",bless:"يسّر الله لكِ جميع أموركِ",ghusl:"الغسل",home:"الرئيسية",fast:"الصيام",sum:"ملخص آخر دورة",sl:"بداية الدم",el:"نهاية الدم",nl:"الدورة القادمة",hist:"سجل الدورات",ln:"العربية"},
+ms:{hi:"Selamat datang, ",defName:"Pengguna",bless:"Semoga Allah permudahkan segala urusanmu",ghusl:"Mandi Wajib",home:"Utama",fast:"Puasa Qada",sum:"Ringkasan Kitaran Terkini",sl:"Mula Haid",el:"Suci / Berhenti",nl:"Anggaran Seterusnya",hist:"Rekod Kitaran",ln:"Melayu"},
+en:{hi:"Welcome, ",defName:"User",bless:"May Allah make all your affairs easy",ghusl:"Ghusl Guide",home:"Home",fast:"Qada Fast",sum:"Latest Cycle Summary",sl:"Period Start",el:"Period End",nl:"Next Estimated",hist:"Cycle History",ln:"English"}
 };
-let db=JSON.parse(localStorage.getItem('uzo_db_v1')||'null')||{currentUser:'guest',users:{guest:{email:'guest',pass:'',name:'Fah ♡',bio:'ขอให้อัลลอฮ์พอพระทัยในตัวฉันค่ะ ♡',ava:2,lang:'th',noti:true,cyc:28,rec:[],qada:0,pep:[]}}};
-(function(){try{const h=JSON.parse(localStorage.getItem('haid_h')||localStorage.getItem('haid_hist')||'[]'),q=parseInt(localStorage.getItem('qada_days')||'0',10);if(h.length&&!db.users.guest.rec.length)db.users.guest.rec=h;if(q&&!db.users.guest.qada)db.users.guest.qada=q}catch(e){}})();
-function saveDB(){localStorage.setItem('uzo_db_v1',JSON.stringify(db))}
+let db=JSON.parse(localStorage.getItem('uzo_db_v1')||'null')||{currentUser:'guest',users:{guest:{email:'guest',pass:'',name:'ผู้ใช้งาน',bio:'ขอให้อัลลอฮ์ทรงประทานความง่ายดายในทุกเรื่อง',ava:2,photo:'',lang:'th',noti:true,cyc:28,rec:[],qada:0,pep:[]}}};
+if(db.users.guest&&db.users.guest.name==='Fah ♡')db.users.guest.name='ผู้ใช้งาน';
+function saveDB(){try{localStorage.setItem('uzo_db_v1',JSON.stringify(db))}catch(e){alert('พื้นที่เก็บข้อมูลในเบราว์เซอร์เต็ม กรุณาใช้รูปขนาดเล็กลง')}}
 function U(){return db.users[db.currentUser||'guest']||db.users.guest}
 let vD=new Date(),mode='start',sD=null,eD=null,pepIdx=0;
 const M_TH=['มกราคม','กุมภาพันธ์','มีนาคม','เมษายน','พฤษภาคม','มิถุนายน','กรกฎาคม','สิงหาคม','กันยายน','ตุลาคม','พฤศจิกายน','ธันวาคม'],W_TH=['อา','จ','อ','พ','พฤ','ศ','ส'];
 function openView(id){document.querySelectorAll('.view').forEach(v=>v.classList.remove('on'));document.getElementById(id).classList.add('on');['nbGhusl','nbHome','nbFast'].forEach(b=>document.getElementById(b).classList.remove('on'));if(id==='vGhusl')document.getElementById('nbGhusl').classList.add('on');if(id==='vHome')document.getElementById('nbHome').classList.add('on');if(id==='vFast')document.getElementById('nbFast').classList.add('on');window.scrollTo(0,0)}
 function closeModal(id){document.getElementById(id).classList.remove('on')}
+function avaMarkup(u){return u.photo?`<img src="${u.photo}">`:AVAS[u.ava||0]}
 function renderUser(){
 const u=U(),L=I18N[u.lang]||I18N.th;
+const showName=(u.email==='guest'&&(!u.name||u.name==='ผู้ใช้งาน'||u.name==='User'||u.name==='Pengguna'||u.name==='مستخدمة'))?L.defName:u.name;
 document.getElementById('tBless').textContent=L.bless;
-document.getElementById('topGreet').textContent=L.hi+u.name;
+document.getElementById('topGreet').textContent=L.hi+showName;
 document.getElementById('topBio').textContent=u.bio;
-document.getElementById('topAva').innerHTML=AVAS[u.ava||0];
-document.getElementById('profAva').innerHTML=AVAS[u.ava||0];
-document.getElementById('profName').textContent=u.name;
+document.getElementById('topAva').innerHTML=avaMarkup(u);
+document.getElementById('profAva').innerHTML=avaMarkup(u);
+document.getElementById('profName').textContent=showName;
 document.getElementById('profEmail').textContent=u.email==='guest'?'ยังไม่เข้าสู่ระบบ (โหมดผู้เยี่ยมชม)':u.email;
 document.getElementById('profBioShow').textContent=u.bio;
-document.getElementById('accBadge').textContent=u.email==='guest'?'เข้าสู่ระบบ':u.name;
+document.getElementById('accBadge').textContent=u.email==='guest'?'เข้าสู่ระบบ':showName;
 document.getElementById('authActionBtn').textContent=u.email==='guest'?'เข้าสู่ระบบ / สมัครบัญชีเพื่อจำข้อมูล':'ออกจากระบบ (ข้อมูลจะยังอยู่)';
-document.getElementById('inName').value=u.name;
+document.getElementById('inName').value=showName;
 document.getElementById('inBio').value=u.bio;
 document.getElementById('cIn').value=u.cyc||28;
 document.getElementById('nlGhusl').textContent=L.ghusl;
@@ -383,17 +454,32 @@ document.getElementById('tHist').textContent=L.hist;
 document.getElementById('curLangLbl').textContent=L.ln;
 document.getElementById('notiSw').classList.toggle('on',!!u.noti);
 document.getElementById('qNum').textContent=(u.qada||0)+' วัน';
-document.getElementById('avaPick').innerHTML=AVAS.map((s,i)=>`<div class="ava-opt ${u.ava===i?'on':''}" onclick="pickAva(${i})"><div style="width:52px;height:52px;margin:0 auto;border-radius:50%;overflow:hidden">${s}</div></div>`).join('');
+document.getElementById('avaPick').innerHTML=AVAS.map((s,i)=>`<div class="ava-opt ${(!u.photo&&u.ava===i)?'on':''}" onclick="pickAva(${i})"><div style="width:52px;height:52px;margin:0 auto;border-radius:50%;overflow:hidden">${s}</div></div>`).join('');
 renderPep();drawHist();drawCal();
 }
-function pickAva(i){U().ava=i;saveDB();renderUser()}
-function saveProf(){const u=U();u.name=document.getElementById('inName').value.trim()||'Fah ♡';u.bio=document.getElementById('inBio').value.trim()||'ขอให้อัลลอฮ์พอพระทัยในตัวฉันค่ะ ♡';saveDB();renderUser();alert('บันทึกโปรไฟล์เรียบร้อยแล้วค่ะ ♡')}
+function uploadAva(e){
+const f=e.target.files[0];if(!f)return;
+const r=new FileReader();
+r.onload=ev=>{
+const img=new Image();
+img.onload=()=>{
+const c=document.createElement('canvas');c.width=200;c.height=200;
+const ctx=c.getContext('2d'),s=Math.min(img.width,img.height);
+ctx.drawImage(img,(img.width-s)/2,(img.height-s)/2,s,s,0,0,200,200);
+U().photo=c.toDataURL('image/jpeg',0.82);saveDB();renderUser();
+};
+img.src=ev.target.result;
+};
+r.readAsDataURL(f);
+}
+function pickAva(i){U().photo='';U().ava=i;saveDB();renderUser()}
+function saveProf(){const u=U();u.name=document.getElementById('inName').value.trim()||'ผู้ใช้งาน';u.bio=document.getElementById('inBio').value.trim()||'ขอให้อัลลอฮ์ทรงประทานความง่ายดายในทุกเรื่อง';saveDB();renderUser();alert('บันทึกโปรไฟล์เรียบร้อยแล้ว')}
 function setLang(l){U().lang=l;saveDB();renderUser()}
 function toggleNoti(){U().noti=!U().noti;saveDB();renderUser()}
 function handleAuthBtn(){if(U().email==='guest')openAuthModal();else{db.currentUser='guest';saveDB();renderUser();openAuthModal()}}
-function openAuthModal(){const list=Object.values(db.users).filter(x=>x.email!=='guest');document.getElementById('savedAccList').innerHTML=list.length?`<div style="font-size:.78rem;font-weight:700;margin-bottom:4px">บัญชีที่บันทึกไว้ในเครื่อง (แตะเพื่อเข้าใช้งาน):</div>`+list.map(x=>`<div class="row-item" style="margin-top:4px;padding:8px 10px" onclick="quickLogin('${x.email}')"><span><strong>${x.name}</strong> (${x.email})</span><span style="color:var(--maroon);font-weight:700">เข้าใช้ ›</span></div>`).join(''):'';document.getElementById('authModal').classList.add('on')}
+function openAuthModal(){const list=Object.values(db.users).filter(x=>x.email!=='guest');document.getElementById('savedAccList').innerHTML=list.length?`<div style="font-size:.78rem;font-weight:700;margin-bottom:4px">บัญชีที่บันทึกไว้ในเครื่อง (แตะเพื่อเข้าใช้งาน):</div>`+list.map(x=>`<div class="row-item" style="margin-top:4px;padding:8px 10px" onclick="quickLogin('${x.email}')"><span><strong>${x.name}</strong> (${x.email})</span><span style="color:var(--maroon);font-weight:700">เข้าใช้</span></div>`).join(''):'';document.getElementById('authModal').classList.add('on')}
 function quickLogin(em){db.currentUser=em;saveDB();closeModal('authModal');renderUser()}
-function doLogin(){const em=document.getElementById('authEmail').value.trim().toLowerCase(),pw=document.getElementById('authPass').value.trim(),nk=document.getElementById('authNick').value.trim();if(!em)return alert('กรุณากรอกอีเมลหรือชื่อผู้ใช้');if(db.users[em]){if(db.users[em].pass&&db.users[em].pass!==pw)return alert('รหัสผ่านไม่ถูกต้อง');db.currentUser=em}else{db.users[em]={email:em,pass:pw,name:nk||'Fah ♡',bio:'ขอให้อัลลอฮ์พอพระทัยในตัวฉันค่ะ ♡',ava:2,lang:U().lang||'th',noti:true,cyc:28,rec:[],qada:0,pep:[]};db.currentUser=em}saveDB();closeModal('authModal');renderUser()}
+function doLogin(){const em=document.getElementById('authEmail').value.trim().toLowerCase(),pw=document.getElementById('authPass').value.trim(),nk=document.getElementById('authNick').value.trim();if(!em)return alert('กรุณากรอกอีเมลหรือชื่อผู้ใช้');if(db.users[em]){if(db.users[em].pass&&db.users[em].pass!==pw)return alert('รหัสผ่านไม่ถูกต้อง');db.currentUser=em}else{db.users[em]={email:em,pass:pw,name:nk||'ผู้ใช้งาน',bio:'ขอให้อัลลอฮ์ทรงประทานความง่ายดายในทุกเรื่อง',ava:2,photo:'',lang:U().lang||'th',noti:true,cyc:28,rec:[],qada:0,pep:[]};db.currentUser=em}saveDB();closeModal('authModal');renderUser()}
 function allPep(){return[...(U().pep||[]),...DEF_PEP]}
 function renderPep(){const l=allPep(),p=l[pepIdx%l.length];document.getElementById('pepText').textContent=p.q;document.getElementById('pepSub').textContent=p.s}
 function nextPep(){pepIdx++;renderPep()}
@@ -428,10 +514,10 @@ document.getElementById('sumE').textContent=eD?fmt(eD):'-';
 const cv=U().cyc||28;
 document.getElementById('sumN').textContent=sD?fmt(new Date(sD.getFullYear(),sD.getMonth(),sD.getDate()+cv)):'-';
 const nt=document.getElementById('calcNote');
-if(sD&&eD){const days=Math.floor((eD-sD)/86400000)+1;nt.innerHTML=days<=15?`✓ ระยะเวลา <strong>${days} วัน</strong> เข้าเกณฑ์หัยฎ์ (งดละหมาด/ศีลอด หยุดสนิทแล้วอาบน้ำฆุสลฺ)`:`⚠️ ระยะเวลา <strong>${days} วัน</strong> เกิน 15 วัน (ส่วนที่เกินเข้าข่ายอิสติฮาเฎาะฮ์)`}
+if(sD&&eD){const days=Math.floor((eD-sD)/86400000)+1;nt.innerHTML=days<=15?`ระยะเวลา <strong>${days} วัน</strong> เข้าเกณฑ์หัยฎ์ (งดละหมาด/ศีลอด หยุดสนิทแล้วอาบน้ำฆุสลฺ)`:`ระยะเวลา <strong>${days} วัน</strong> เกิน 15 วัน (ส่วนที่เกินเข้าข่ายอิสติฮาเฎาะฮ์)`}
 else nt.textContent='แตะเลือกวันเริ่มและวันหยุดบนปฏิทินเพื่อคำนวณ';
 }
-function saveRec(){if(!sD||!eD)return alert('กรุณาจิ้มเลือกวันเริ่มและวันหยุดบนปฏิทินก่อนบันทึก');U().rec=U().rec||[];U().rec.unshift({s:sD.toISOString(),e:eD.toISOString()});saveDB();drawHist();alert('บันทึกข้อมูลลงบัญชีเรียบร้อยแล้ว ♡')}
+function saveRec(){if(!sD||!eD)return alert('กรุณาจิ้มเลือกวันเริ่มและวันหยุดบนปฏิทินก่อนบันทึก');U().rec=U().rec||[];U().rec.unshift({s:sD.toISOString(),e:eD.toISOString()});saveDB();drawHist();alert('บันทึกข้อมูลลงบัญชีเรียบร้อยแล้ว')}
 function delRec(i){U().rec.splice(i,1);saveDB();drawHist()}
 function drawHist(){const r=U().rec||[],el=document.getElementById('hList');if(!r.length){el.textContent='ยังไม่มีประวัติการบันทึก';return}const fmt=s=>new Date(s).toLocaleDateString('th-TH',{day:'numeric',month:'short',year:'2-digit'});el.innerHTML=r.map((x,i)=>{const d=Math.max(1,Math.round((new Date(x.e)-new Date(x.s))/86400000)+1);return`<div class="row-item" style="cursor:default"><span>เริ่ม <strong>${fmt(x.s)}</strong> — หยุด <strong>${fmt(x.e)}</strong> (${d} วัน)</span><button class="btn" style="padding:2px 8px;font-size:.75rem" onclick="delRec(${i})">ลบ</button></div>`}).join('')}
 function setQ(n){U().qada=Math.max(0,(U().qada||0)+n);saveDB();renderUser()}
@@ -443,9 +529,9 @@ const GHUSL_DATA=[
 `<div class="sec-h"><span>วายิบ (รุก่น) และ สุนนะห์</span></div><div style="font-weight:700;color:var(--maroon);font-size:.88rem">รุก่น 2 ข้อ (ขาดไม่ได้):</div><ol style="margin:4px 0 10px;padding-left:1.2em;font-size:.88rem"><li>ตั้งเจตนา (เหนียต) พร้อมน้ำแรกที่สัมผัสร่างกาย</li><li>ให้น้ำไหลทั่วร่างกาย โคนผม ซอกเล็บ และจุดอับชื้นทั้งหมด</li></ol><div style="font-weight:700;color:var(--maroon);font-size:.88rem">เช็กลิสต์สุนนะห์:</div><label class="chk"><input type="checkbox"> กล่าวบิสมิลลาฮ์ และล้างมือ 3 ครั้ง</label><label class="chk"><input type="checkbox"> ล้างทำความสะอาดอวัยวะเพศด้วยมือซ้าย</label><label class="chk"><input type="checkbox"> อาบน้ำละหมาดให้สมบูรณ์ก่อนรดน้ำทั่วตัว</label><label class="chk"><input type="checkbox"> สางผมและรดน้ำศีรษะ 3 ครั้ง ตามด้วยซีกขวาและซีกซ้าย</label>`
 ];
 function gTab(i,b){document.querySelectorAll('.g4-btn').forEach(x=>x.classList.remove('on'));b.classList.add('on');document.getElementById('gBody').innerHTML=GHUSL_DATA[i]}
-function copyTxt(t){navigator.clipboard?.writeText(t);alert('คัดลอกข้อความเรียบร้อยแล้ว ♡')}
+function copyTxt(t){navigator.clipboard?.writeText(t);alert('คัดลอกข้อความเรียบร้อยแล้ว')}
 function openBackupModal(){document.getElementById('bakCode').value=btoa(unescape(encodeURIComponent(JSON.stringify(db))));document.getElementById('bakModal').classList.add('on')}
-function restoreBak(){try{const raw=document.getElementById('bakCode').value.trim(),parsed=JSON.parse(decodeURIComponent(escape(atob(raw))));if(parsed&&parsed.users){db=parsed;saveDB();renderUser();closeModal('bakModal');alert('กู้คืนข้อมูลบัญชีเรียบร้อยแล้ว ♡')}}catch(e){alert('รหัสสำรองไม่ถูกต้อง กรุณาตรวจสอบอีกครั้ง')}}
+function restoreBak(){try{const raw=document.getElementById('bakCode').value.trim(),parsed=JSON.parse(decodeURIComponent(escape(atob(raw))));if(parsed&&parsed.users){db=parsed;saveDB();renderUser();closeModal('bakModal');alert('กู้คืนข้อมูลบัญชีเรียบร้อยแล้ว')}}catch(e){alert('รหัสสำรองไม่ถูกต้อง กรุณาตรวจสอบอีกครั้ง')}}
 gTab(0,document.querySelector('.g4-btn'));
 renderUser();
 </script>
